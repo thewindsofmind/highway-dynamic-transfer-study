@@ -573,7 +573,7 @@ def build_manuscript_package(repo_root: Path, configs: Dict[str, Any]) -> Dict[s
 \title{Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom: A Tier 1 Multi-Fidelity Multibody, Control, and Global Sensitivity Study}
 
 \author{Andrew~Dutton-Topper,~\IEEEmembership{Sole Proprietor, Dutton-Topper Devices}%
-\thanks{A. Dutton-Topper is with Dutton-Topper Devices. This document represents Release \texttt{v1.0-phase1-tier1} of the open-source multi-fidelity validation repository \texttt{highway-dynamic-transfer-study}. Simulation code is MIT-licensed; manuscript text and figures are licensed under CC-BY-4.0.}}
+\thanks{A. Dutton-Topper is with Dutton-Topper Devices. This document represents Release \texttt{v1.0.1-phase1-tier1} (superseding \texttt{v1.0-phase1-tier1}) of the open-source multi-fidelity validation repository \texttt{highway-dynamic-transfer-study}. Simulation code is MIT-licensed; manuscript text and figures are licensed under CC-BY-4.0.}}
 
 \markboth{IEEE Transactions on Intelligent Transportation Systems (Phase 1 / Tier 1 Preprint Draft)}{Dutton-Topper: Autonomous High-Speed Highway Payload Transfer (Method 13)}
 
@@ -852,7 +852,7 @@ Corner Case ID & $V_\infty$ (m/s) & Yaw $\beta$ (deg) & Wake Shift $\Delta y_w$ 
 \end{table*}
 
 \section{Conclusion, Handoff Summary, and Open Reproducibility}
-This Phase~1 (Tier~1) study established rigorous, verified, statistically bounded operating envelopes for Method~13 across three operational regimes, confirming that an EW-resilient 5~ms optical/IR link with Variant~13B linear roller guides sustains intact expressway transfers up to $@@V_R2_AB1_W8@@$~m/s ($@@V_R2_AB1_W8_MPH@@$~mph) in 8~m/s crosswind and $@@V_R2_AB1_W0@@$~m/s ($@@V_R2_AB1_W0_MPH@@$~mph, Y-rated tire ceiling) in calm air, while preserving unmanned tactical resupply envelopes of $\ge @@V_R3A_H_W8@@$~m/s (right-censored on Class~B) and $@@V_R3B_H_W8@@$~m/s (Class~C) on dusty theater roads ($\mu=0.70$). Table~\ref{tab:handoff} summarizes the 7 automatically exported critical corner points saved to \texttt{phase1\_tier1\_multibody/handoff/} for Phase~2 CFD and Phase~3 FSI validation. All configurations, scripts, 8-gate \texttt{pytest} verification checks, summary CSVs, vector figures, and hardware/seed provenance (\texttt{reproducibility/provenance\_manifest.json}) are published in release \texttt{v1.0-phase1-tier1} of \texttt{highway-dynamic-transfer-study} for one-command reproduction via \texttt{python run\_phase1.py -{}-all}.
+This Phase~1 (Tier~1) study established rigorous, verified, statistically bounded operating envelopes for Method~13 across three operational regimes, confirming that an EW-resilient 5~ms optical/IR link with Variant~13B linear roller guides sustains intact expressway transfers up to $@@V_R2_AB1_W8@@$~m/s ($@@V_R2_AB1_W8_MPH@@$~mph) in 8~m/s crosswind and $@@V_R2_AB1_W0@@$~m/s ($@@V_R2_AB1_W0_MPH@@$~mph, Y-rated tire ceiling) in calm air, while preserving unmanned tactical resupply envelopes of $\ge @@V_R3A_H_W8@@$~m/s (right-censored on Class~B) and $@@V_R3B_H_W8@@$~m/s (Class~C) on dusty theater roads ($\mu=0.70$). Table~\ref{tab:handoff} summarizes the 7 automatically exported critical corner points saved to \texttt{phase1\_tier1\_multibody/handoff/} for Phase~2 CFD and Phase~3 FSI validation. All configurations, scripts, 8-gate \texttt{pytest} verification checks, summary CSVs, vector figures, and hardware/seed provenance (\texttt{reproducibility/provenance\_manifest.json}) are published in release \texttt{v1.0.1-phase1-tier1} of \texttt{highway-dynamic-transfer-study} for one-command reproduction via \texttt{python run\_phase1.py -{}-all}.
 
 \bibliographystyle{IEEEtran}
 \bibliography{references}
@@ -903,7 +903,7 @@ This Phase~1 (Tier~1) study established rigorous, verified, statistically bounde
         "# Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom",
         "",
         "**Author:** Andrew Dutton-Topper (Sole Proprietor, Dutton-Topper Devices)  ",
-        "**Release:** `v1.0-phase1-tier1` | **Target Venue:** *IEEE Transactions on Intelligent Transportation Systems* (`IEEEtran`)  ",
+        "**Release:** `v1.0.1-phase1-tier1` (superseding `v1.0-phase1-tier1`) | **Target Venue:** *IEEE Transactions on Intelligent Transportation Systems* (`IEEEtran`)  ",
         "**Licenses:** MIT (code/configs), CC-BY-4.0 (manuscript text & figures)",
         "",
         "## Abstract",

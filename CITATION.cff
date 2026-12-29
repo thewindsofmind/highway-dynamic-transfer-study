@@ -1,22 +1,28 @@
 cff-version: 1.2.0
-message: "If you use this simulation framework, dataset, or manuscript in your research, please cite it as below."
+message: "If you use this simulation framework, dataset, or manuscript in your research, please cite it as below. Simulation code and configs are MIT-licensed; manuscript text and publication figures are CC-BY-4.0."
 title: "Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom: A Tier 1 Multi-Fidelity Multibody, Control, and Global Sensitivity Study"
-version: "1.0.0-phase1-tier1"
-date-released: "2026-12-28"
+version: "1.0.1-phase1-tier1"
+date-released: "2026-12-29"
+# doi: "10.5281/zenodo.PENDING"  # Uncomment and replace once minted via GitHub-Zenodo release integration
 license: MIT
+license-url: "https://github.com/thewindsofmind/highway-dynamic-transfer-study/blob/main/LICENSE"
 authors:
   - family-names: "Dutton-Topper"
     given-names: "Andrew"
     affiliation: "Dutton-Topper Devices (Sole Proprietor)"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"  # Pending author ORCID
 keywords:
   - autonomous vehicles
   - cooperative adaptive cruise control
   - vehicle-to-vehicle dynamic transfer
   - multibody vehicle dynamics
   - pneumatic flying boom
+  - EW-resilient optical link
   - ISO 8608
   - ISO 2631-1
   - global sensitivity analysis
   - Sobol indices
   - PyTorch CUDA
 repository-code: "https://github.com/thewindsofmind/highway-dynamic-transfer-study"
+url: "https://github.com/thewindsofmind/highway-dynamic-transfer-study"
+abstract: "Phase 1 (Tier 1) GPU-batched twin 14-DOF multibody, CACC/MPC, ISO 8608 Class A/B/C road excitation, ISO 2631-1 cabin NVH, aero-wake surrogate, polytropic pneumatic sabot, three-tier emergency abort, and Saltelli Sobol global sensitivity study establishing the maximum safe repeatable operating velocity of Method 13 (Inline Compliant Telescoping Pneumatic Flying Boom) for autonomous high-speed vehicle-to-vehicle transfer of a standardized 4.536 kg cylindrical canister, with automated corner-case boundary manifests for downstream Tier 2 OpenFOAM IDDES CFD and Tier 3 CalculiX/preCICE FSI validation. Simulation code is MIT-licensed; manuscript text and publication figures are licensed under CC-BY-4.0."

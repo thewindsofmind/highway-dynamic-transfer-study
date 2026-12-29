@@ -1,0 +1,29 @@
+{
+  "title": "Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom: Phase 1 (Tier 1) Study and Multi-Fidelity Handoff Package",
+  "version": "1.0.1-phase1-tier1",
+  "publication_date": "2026-12-29",
+  "upload_type": "software",
+  "description": "Phase 1 (Tier 1) computational engineering study, PyTorch CUDA moving-reference-frame 14-DOF multibody/control/aero-wake simulator, 8-gate pytest verification suite, Saltelli Sobol global sensitivity outputs, Richardson timestep convergence bounds, automated Phase 2 (OpenFOAM IDDES CFD) and Phase 3 (CalculiX/preCICE FSI) corner-case handoff manifests, 7 vector publication figures, and compiled 13-page IEEEtran preprint manuscript for Method 13 (Inline Compliant Telescoping Pneumatic Flying Boom). Dual licensing: MIT for simulation code, scripts, and configs; CC-BY-4.0 for manuscript text (paper/manuscript.*) and figures (paper/figures/). Release v1.0.1-phase1-tier1 supersedes v1.0-phase1-tier1.",
+  "creators": [
+    {
+      "name": "Dutton-Topper, Andrew",
+      "affiliation": "Dutton-Topper Devices (Sole Proprietor)"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "autonomous vehicle platooning",
+    "dynamic payload transfer",
+    "pneumatic flying boom",
+    "14-DOF multibody vehicle dynamics",
+    "cooperative adaptive cruise control",
+    "EW-resilient optical link",
+    "ISO 8608",
+    "ISO 2631-1",
+    "Sobol global sensitivity analysis",
+    "PyTorch CUDA",
+    "multi-fidelity CFD/FSI handoff"
+  ],
+  "notes": "Dual license: MIT License for software/simulation code and configuration files; CC-BY-4.0 for manuscript prose (paper/manuscript.tex, paper/manuscript.md, paper/manuscript.pdf) and publication figures (paper/figures/). Author ORCID and Zenodo concept/version DOI are pending minting upon GitHub-Zenodo release integration; update CITATION.cff and README.md after DOI assignment. Preprint draft: Tier 1 reduced-order study preceding Tier 2 CFD, Tier 3 FSI, and Tier 4 proving-ground validation."
+}

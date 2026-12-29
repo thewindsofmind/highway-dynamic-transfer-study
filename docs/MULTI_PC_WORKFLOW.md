@@ -81,7 +81,7 @@ Keep `main` clean, reproducible, and verified at all times:
 | `feature/<scope>` | Physics extensions, new sweep regimes, CFD/FSI connectors | `feature/regime-sweeps`, `feature/tier2-openfoam` |
 | `docs/<scope>` | Manuscript revisions, figure polish, README/workflow updates | `docs/paper-polish` |
 | `fix/<scope>` | Bug fixes or numerical precision patches | `fix/abort-lag-calibration` |
-| `v<major>.<minor>-phase<P>-tier<T>` | Annotated immutable release tags matching paper drafts | `v1.0-phase1-tier1` |
+| `v<major>.<minor>.<patch>-phase<P>-tier<T>` | Annotated immutable release tags matching paper drafts & Zenodo archives | `v1.0.1-phase1-tier1` |
 
 ### Standard Feature & Release Commands
 ```bash
@@ -97,8 +97,8 @@ git add -A
 git commit -m "feat(sweeps): add Regime 3C gravel ablation"
 git push -u origin feature/regime-sweeps
 
-# Create annotated milestone tag on verified main
+# Create annotated milestone tag on verified main (always increment patch tags after Zenodo archival rather than force-moving published tags)
 git checkout main
-git tag -a v1.0-phase1-tier1 -m "Phase 1 (Tier 1) verified baseline, 3-regime envelopes, Sobol GSA, and IEEEtran PDF"
-git push origin v1.0-phase1-tier1
+git tag -a v1.0.1-phase1-tier1 -m "Phase 1 (Tier 1) audited release: 3-regime envelopes, sanitized Sobol Table VI, 13-page IEEEtran PDF, and Zenodo metadata"
+git push origin v1.0.1-phase1-tier1
 ```

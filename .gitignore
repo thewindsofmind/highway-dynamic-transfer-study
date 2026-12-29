@@ -1,8 +1,9 @@
 # ==============================================================================
 # highway-dynamic-transfer-study — Hardened .gitignore
 # Track: source code, configs, provenance CSV/JSON manifests, scripts, tests,
+#        CITATION.cff, .zenodo.json, docs/, assets/renders/ (<50 MB),
 #        paper/manuscript.{tex,md,pdf}, paper/references.bib, paper/figures/,
-#        assets/renders/ (<50 MB), docs/, requirements.txt, environment_lock.txt
+#        requirements.txt, environment_lock.txt
 # ==============================================================================
 
 # Python environments & caches (never commit virtualenvs or bytecode)

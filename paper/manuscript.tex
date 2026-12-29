@@ -18,7 +18,7 @@
 \title{Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom: A Tier 1 Multi-Fidelity Multibody, Control, and Global Sensitivity Study}
 
 \author{Andrew~Dutton-Topper,~\IEEEmembership{Sole Proprietor, Dutton-Topper Devices}%
-\thanks{A. Dutton-Topper is with Dutton-Topper Devices. This document represents Release \texttt{v1.0-phase1-tier1} of the open-source multi-fidelity validation repository \texttt{highway-dynamic-transfer-study}. Simulation code is MIT-licensed; manuscript text and figures are licensed under CC-BY-4.0.}}
+\thanks{A. Dutton-Topper is with Dutton-Topper Devices. This document represents Release \texttt{v1.0.1-phase1-tier1} (superseding \texttt{v1.0-phase1-tier1}) of the open-source multi-fidelity validation repository \texttt{highway-dynamic-transfer-study}. Simulation code is MIT-licensed; manuscript text and figures are licensed under CC-BY-4.0.}}
 
 \markboth{IEEE Transactions on Intelligent Transportation Systems (Phase 1 / Tier 1 Preprint Draft)}{Dutton-Topper: Autonomous High-Speed Highway Payload Transfer (Method 13)}
 
@@ -411,7 +411,7 @@ C7: R3B Class~C Rough & 26.5 & 16.8 & 0.770 & 1.27 & 62.7 & 278 \\
 \end{table*}
 
 \section{Conclusion, Handoff Summary, and Open Reproducibility}
-This Phase~1 (Tier~1) study established rigorous, verified, statistically bounded operating envelopes for Method~13 across three operational regimes, confirming that an EW-resilient 5~ms optical/IR link with Variant~13B linear roller guides sustains intact expressway transfers up to $76.5$~m/s ($171.1$~mph) in 8~m/s crosswind and $83.0$~m/s ($185.7$~mph, Y-rated tire ceiling) in calm air, while preserving unmanned tactical resupply envelopes of $\ge 50.0$~m/s (right-censored on Class~B) and $26.5$~m/s (Class~C) on dusty theater roads ($\mu=0.70$). Table~\ref{tab:handoff} summarizes the 7 automatically exported critical corner points saved to \texttt{phase1\_tier1\_multibody/handoff/} for Phase~2 CFD and Phase~3 FSI validation. All configurations, scripts, 8-gate \texttt{pytest} verification checks, summary CSVs, vector figures, and hardware/seed provenance (\texttt{reproducibility/provenance\_manifest.json}) are published in release \texttt{v1.0-phase1-tier1} of \texttt{highway-dynamic-transfer-study} for one-command reproduction via \texttt{python run\_phase1.py -{}-all}.
+This Phase~1 (Tier~1) study established rigorous, verified, statistically bounded operating envelopes for Method~13 across three operational regimes, confirming that an EW-resilient 5~ms optical/IR link with Variant~13B linear roller guides sustains intact expressway transfers up to $76.5$~m/s ($171.1$~mph) in 8~m/s crosswind and $83.0$~m/s ($185.7$~mph, Y-rated tire ceiling) in calm air, while preserving unmanned tactical resupply envelopes of $\ge 50.0$~m/s (right-censored on Class~B) and $26.5$~m/s (Class~C) on dusty theater roads ($\mu=0.70$). Table~\ref{tab:handoff} summarizes the 7 automatically exported critical corner points saved to \texttt{phase1\_tier1\_multibody/handoff/} for Phase~2 CFD and Phase~3 FSI validation. All configurations, scripts, 8-gate \texttt{pytest} verification checks, summary CSVs, vector figures, and hardware/seed provenance (\texttt{reproducibility/provenance\_manifest.json}) are published in release \texttt{v1.0.1-phase1-tier1} of \texttt{highway-dynamic-transfer-study} for one-command reproduction via \texttt{python run\_phase1.py -{}-all}.
 
 \bibliographystyle{IEEEtran}
 \bibliography{references}
