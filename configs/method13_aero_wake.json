@@ -1,0 +1,57 @@
+{
+  "air_density_kg_per_m3": 1.225,
+  "kinematic_viscosity_m2_per_s": 1.5e-5,
+  "wind_cases": {
+    "calm": {
+      "speed_m_per_s": 0.0,
+      "yaw_deg": 90.0
+    },
+    "crosswind_8ms": {
+      "speed_m_per_s": 8.0,
+      "yaw_deg": 90.0
+    }
+  },
+  "sobol_wind_ranges": {
+    "wind_speed_m_per_s": [0.0, 10.0],
+    "wind_yaw_deg": [0.0, 180.0]
+  },
+  "platoon_wake_surrogate": {
+    "frontal_area_m2": 2.75,
+    "isolated_cd": 0.29,
+    "max_combined_drag_reduction_frac": 0.22,
+    "optimal_gap_min_m": 1.5,
+    "optimal_gap_max_m": 2.5,
+    "wake_decay_length_m": 4.2,
+    "wake_half_width_m": 0.88,
+    "wake_deflection_gain": 1.02,
+    "boom_od_m": 0.170,
+    "cylinder_cd_crossflow": 1.15,
+    "strouhal_number": 0.20,
+    "vortex_shedding_band_hz": [5.0, 15.0],
+    "unsteady_cl_rms": 0.42,
+    "shear_layer_amplification": 1.38,
+    "crosswind_drag_penalty_per_deg": 0.014
+  },
+  "chassis_aero_profiles": {
+    "production_ev_van_lift": {
+      "cd0": 0.29,
+      "cl_front_base": 0.30,
+      "cl_rear_base": 0.10,
+      "cl_front_onset_speed_m_per_s": 48.0,
+      "cl_front_nonlinear_slope": 0.018,
+      "cy_side_force_per_rad": 2.45,
+      "cn_yaw_moment_per_rad": 0.65,
+      "c_roll_moment_per_rad": 0.78
+    },
+    "purpose_built_flat_diffuser": {
+      "cd0": 0.25,
+      "cl_front_base": -0.02,
+      "cl_rear_base": -0.04,
+      "cl_front_onset_speed_m_per_s": 95.0,
+      "cl_front_nonlinear_slope": 0.0,
+      "cy_side_force_per_rad": 1.65,
+      "cn_yaw_moment_per_rad": 0.34,
+      "c_roll_moment_per_rad": 0.45
+    }
+  }
+}

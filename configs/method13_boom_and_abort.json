@@ -1,0 +1,90 @@
+{
+  "boom_geometry": {
+    "nominal_bumper_gap_m": 2.50,
+    "sobol_gap_range_m": [1.50, 3.00],
+    "boom_nominal_length_m": 2.50,
+    "tube_id_m": 0.144,
+    "tube_od_m": 0.170,
+    "tube_mass_kg": 9.8,
+    "carbon_EI_Nm2": 1.45e5,
+    "telescoping_stroke_m": 0.60,
+    "gimbal_k_Nm_per_rad": 180.0,
+    "gimbal_c_Nms_per_rad": 42.0,
+    "collar_k_lat_N_per_m": 3200.0,
+    "collar_c_lat_Ns_per_m": 220.0,
+    "collar_k_vert_N_per_m": 3200.0,
+    "collar_c_vert_Ns_per_m": 220.0,
+    "collar_axial_compliance_N_per_m": 0.0,
+    "collar_magnetic_release_time_s": 0.012,
+    "gimbal_attach_z_m": 0.95,
+    "collar_attach_z_m": 0.95
+  },
+  "bearing_variants": {
+    "13A": {
+      "name": "Dry Polymer Bushings",
+      "mu_nominal": 0.25,
+      "mu_range": [0.15, 0.35],
+      "min_overlap_m": 0.40,
+      "stick_slip_ratio": 1.28,
+      "collar_shock_transmissibility": 0.92
+    },
+    "13B": {
+      "name": "Preloaded Recirculating Linear Roller Guides",
+      "mu_nominal": 0.010,
+      "mu_range": [0.005, 0.015],
+      "min_overlap_m": 0.45,
+      "stick_slip_ratio": 1.05,
+      "collar_shock_transmissibility": 0.35
+    }
+  },
+  "pneumatic_sabot": {
+    "launch_pressure_nominal_pa": 20000.0,
+    "launch_pressure_sobol_range_pa": [12000.0, 35000.0],
+    "ambient_pressure_pa": 101325.0,
+    "seal_friction_N": 22.0,
+    "polytropic_gamma": 1.4,
+    "receiver_cushion_length_m": 0.95,
+    "receiver_dead_volume_m3": 0.052,
+    "receiver_dead_volume_note": "52 L receiver nose dead plenum (~0.052 m^3); documented packaging constraint in Sections III and VI",
+    "valve_smooth_halfwidth_s": 0.0012,
+    "cushion_smooth_halfwidth_m": 0.0025,
+    "bleed_orifice_cd_area_m2": 3.8e-5,
+    "transfer_start_time_s": 1.50,
+    "launch_tube_accel_length_m": 1.25
+  },
+  "abort_protocol": {
+    "exact_full_stop_equation": "Delta_x_close = V * Delta_tau (symmetric constant deceleration a_max, pure dead-time lag Delta_tau)",
+    "trigger_sabot_fraction": 0.50,
+    "combined_v2v_brake_lag_nominal_s": 0.050,
+    "sobol_lag_range_s": [0.010, 0.100],
+    "commit_fraction_threshold": 0.55,
+    "breech_muzzle_gate_close_time_s": 0.015,
+    "gate_arrest_max_g": 42.0,
+    "cases": {
+      "Abort_Case_1": {
+        "name": "Symmetric Commanded Emergency Braking (50 ms lag)",
+        "lead_decel_m_per_s2": 8.5,
+        "follower_decel_m_per_s2": 8.5,
+        "follower_lag_s": 0.050,
+        "lead_ramp_tau_s": 0.025,
+        "uncommanded_fault": false
+      },
+      "Abort_Case_2": {
+        "name": "Asymmetric Software-Capped Lead Braking (7.2 vs 8.5 m/s^2)",
+        "lead_decel_m_per_s2": 7.2,
+        "follower_decel_m_per_s2": 8.5,
+        "follower_lag_s": 0.050,
+        "lead_ramp_tau_s": 0.035,
+        "uncommanded_fault": false
+      },
+      "Abort_Case_3": {
+        "name": "Uncommanded Catastrophic Lead Fault (Instantaneous 8.5 m/s^2)",
+        "lead_decel_m_per_s2": 8.5,
+        "follower_decel_m_per_s2": 8.5,
+        "follower_lag_s": 0.050,
+        "lead_ramp_tau_s": 0.002,
+        "uncommanded_fault": true
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "method_id": 1,
+    "name": "Side-by-Side Spiraling Ballistic Projectile",
+    "geometry_class": "Side-by-Side (Free Flight)",
+    "vmax_calm_m_s": 40.0,
+    "vmax_crosswind_m_s": 28.8,
+    "key_physical_metric": "Drift>0.25 m above 40.0 m/s (t=0.20 s)",
+    "primary_limiting_mechanism": "Slipstream crossflow AoA, Magnus/gyroscopic yaw drift, high catch-bay G",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 2,
+    "name": "Side-by-Side Temporary Tether & Trolley",
+    "geometry_class": "Side-by-Side (Flexible Link)",
+    "vmax_calm_m_s": 41.1,
+    "vmax_crosswind_m_s": 34.3,
+    "key_physical_metric": "q=551/2205/3920 Pa @ 30/60/80 m/s",
+    "primary_limiting_mechanism": "V^2 drag blowback, VIV cable flutter, inertial swing & snap chassis pull",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 3,
+    "name": "Roof-Mounted Multi-DOF Robotic Arm",
+    "geometry_class": "Side-by-Side (Rigid Articulated)",
+    "vmax_calm_m_s": 43.7,
+    "vmax_crosswind_m_s": 35.0,
+    "key_physical_metric": "M_root=450 N*m @ 43.7 m/s",
+    "primary_limiting_mechanism": "V^2 link drag, joint torque/velocity saturation, roof overturning moment",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 4,
+    "name": "Side-by-Side Fixed-Wing Mini UAV",
+    "geometry_class": "Side-by-Side (Free-Flying UAV)",
+    "vmax_calm_m_s": 33.5,
+    "vmax_crosswind_m_s": 24.0,
+    "key_physical_metric": "W/S=238 N/m^2, V_stall=17.3 m/s",
+    "primary_limiting_mechanism": "Speed-delta capture breaks platoon sync; bluff-body wake shear vortices",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 5,
+    "name": "Side-by-Side Rotating-Wing Mini UAV",
+    "geometry_class": "Side-by-Side (Free-Flying UAV)",
+    "vmax_calm_m_s": 22.0,
+    "vmax_crosswind_m_s": 16.0,
+    "key_physical_metric": "Max tilt ~35 deg, AUW ~9.5 kg",
+    "primary_limiting_mechanism": "Retreating-blade stall, parasite drag saturation, shear flip-over torque",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 6,
+    "name": "Side-by-Side Interlocking Gullwing & Chute",
+    "geometry_class": "Side-by-Side (Rigid/Semi-Rigid)",
+    "vmax_calm_m_s": 26.0,
+    "vmax_crosswind_m_s": 20.0,
+    "key_physical_metric": "Bernoulli suction ~2.3 kN @ 35 m/s",
+    "primary_limiting_mechanism": "Kinematic 6-DOF over-constraint (10-14 Hz wheel-hop), Bernoulli suction shear",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 7,
+    "name": "Inline Fore-to-Aft Trailing Drogue Tether",
+    "geometry_class": "Inline (Flexible Wake Tether)",
+    "vmax_calm_m_s": 34.0,
+    "vmax_crosswind_m_s": 25.0,
+    "key_physical_metric": "Wake turbulence intensity >25%, snap load >2.5x static",
+    "primary_limiting_mechanism": "Wake vortex cable whipping, oscillation modes, capture/release snap loads",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 8,
+    "name": "Inline Railroad Knuckle Coupler",
+    "geometry_class": "Inline (Rigid Mechanical Hitch)",
+    "vmax_calm_m_s": 30.0,
+    "vmax_crosswind_m_s": 26.0,
+    "key_physical_metric": "0.05 g braking delta -> 981 N compression",
+    "primary_limiting_mechanism": "Buff-and-draft hitch shock & compressive yaw buckling (jackknife)",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 9,
+    "name": "Inline Tethered Steerable Kite",
+    "geometry_class": "Inline (Aerodynamic Tethered)",
+    "vmax_calm_m_s": 31.0,
+    "vmax_crosswind_m_s": 21.0,
+    "key_physical_metric": "Slack-tether authority loss in shifted wake",
+    "primary_limiting_mechanism": "Turbulent wake lift collapse, slack-tether transients, crosswind wake shift",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 10,
+    "name": "Front-Fascia Venturi Air-Funnel Chute",
+    "geometry_class": "Inline (Passive Duct \u2014 Infeasible)",
+    "vmax_calm_m_s": 0.0,
+    "vmax_crosswind_m_s": 0.0,
+    "key_physical_metric": "Stagnation spill; passive net thrust < centrifugal friction",
+    "primary_limiting_mechanism": "Violates passive incompressible duct continuity without active sabot kicker",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 11,
+    "name": "Stationary Roadside Launcher to Moving Bed",
+    "geometry_class": "Ground-to-Vehicle (High Delta-V)",
+    "vmax_calm_m_s": 17.2,
+    "vmax_crosswind_m_s": 15.4,
+    "key_physical_metric": "KE=4593 J @ 45 m/s (>100 g if s<1 m; 28.0 m/s @ 50 g)",
+    "primary_limiting_mechanism": "Severe 0.5*m*V^2 relative kinetic energy & impractical highway launch rail",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 12,
+    "name": "Front-Hinged Aerodynamic Oar Pivoting Boom",
+    "geometry_class": "Side-by-Side (Cantilevered Boom)",
+    "vmax_calm_m_s": 54.0,
+    "vmax_crosswind_m_s": 42.1,
+    "key_physical_metric": "Yaw moment ~600 N*m @ 54.0 m/s (2.4 m arm)",
+    "primary_limiting_mechanism": "Offset V^2 drag asymmetric yaw torque & cantilevered aeroelastic flutter",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 14,
+    "name": "Inline Trapped-Wake Linear-Motor Handoff",
+    "geometry_class": "Inline (Non-Contact Wake Cavity)",
+    "vmax_calm_m_s": 54.0,
+    "vmax_crosswind_m_s": 36.0,
+    "key_physical_metric": "t=0.20 s, drop=0.20 m, <6 g catch",
+    "primary_limiting_mechanism": "Crosswind (8 m/s) tilts recirculation cavity; free parcel exposed to shear",
+    "tier1_selected": false
+  },
+  {
+    "method_id": 13,
+    "name": "Inline Compliant Telescoping Pneumatic Flying Boom",
+    "geometry_class": "Inline (Enclosed Compliant Boom)",
+    "vmax_calm_m_s": 75.0,
+    "vmax_crosswind_m_s": 72.0,
+    "key_physical_metric": "304 N net (6.83 g), 12.94 m/s, 0.39 s, 380 J, 0.017 g recoil",
+    "primary_limiting_mechanism": "Isolated for Tier 1: chassis aero lift/tires, close-gap abort, 13A/13B binding",
+    "tier1_selected": true
+  }
+]

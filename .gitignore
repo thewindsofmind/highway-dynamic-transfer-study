@@ -1,0 +1,75 @@
+# ==============================================================================
+# highway-dynamic-transfer-study — Hardened .gitignore
+# Track: source code, configs, provenance CSV/JSON manifests, scripts, tests,
+#        paper/manuscript.{tex,md,pdf}, paper/references.bib, paper/figures/,
+#        assets/renders/ (<50 MB), docs/, requirements.txt, environment_lock.txt
+# ==============================================================================
+
+# Python environments & caches (never commit virtualenvs or bytecode)
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Raw Monte Carlo / Sobol dumps & intermediate CUDA checkpoints
+phase1_tier1_multibody/results/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+*.pkl
+*.pickle
+*_raw.csv
+*_raw.json
+
+# Scratch directories, logs, and temporary outputs
+scratch/
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Temporary LaTeX build artifacts (keep manuscript.tex, references.bib, manuscript.md, manuscript.pdf, figures/)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.toc
+paper/*.lof
+paper/*.lot
+
+# Local secrets, tokens, and credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*token*
+credentials.json
+client_secret*.json
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.iml

@@ -1,0 +1,76 @@
+{
+  "Config_P": [
+    {
+      "speed_m_s": 30.0,
+      "cabin_rms_mean_m_s2": 0.2138,
+      "cabin_rms_p95_m_s2": 0.2615,
+      "tire_dlc_mean": 0.0275,
+      "sabot_g_mean": 13.84
+    },
+    {
+      "speed_m_s": 40.0,
+      "cabin_rms_mean_m_s2": 0.2447,
+      "cabin_rms_p95_m_s2": 0.2977,
+      "tire_dlc_mean": 0.0326,
+      "sabot_g_mean": 13.84
+    },
+    {
+      "speed_m_s": 50.0,
+      "cabin_rms_mean_m_s2": 0.2782,
+      "cabin_rms_p95_m_s2": 0.3423,
+      "tire_dlc_mean": 0.0391,
+      "sabot_g_mean": 13.84
+    },
+    {
+      "speed_m_s": 60.0,
+      "cabin_rms_mean_m_s2": 0.3399,
+      "cabin_rms_p95_m_s2": 0.4127,
+      "tire_dlc_mean": 0.0576,
+      "sabot_g_mean": 13.84
+    },
+    {
+      "speed_m_s": 70.0,
+      "cabin_rms_mean_m_s2": 0.452,
+      "cabin_rms_p95_m_s2": 0.5413,
+      "tire_dlc_mean": 0.1293,
+      "sabot_g_mean": 13.84
+    }
+  ],
+  "Config_H": [
+    {
+      "speed_m_s": 30.0,
+      "cabin_rms_mean_m_s2": 0.1905,
+      "cabin_rms_p95_m_s2": 0.2327,
+      "tire_dlc_mean": 0.0267,
+      "sabot_g_mean": 13.84
+    },
+    {
+      "speed_m_s": 40.0,
+      "cabin_rms_mean_m_s2": 0.2043,
+      "cabin_rms_p95_m_s2": 0.248,
+      "tire_dlc_mean": 0.0308,
+      "sabot_g_mean": 13.84
+    },
+    {
+      "speed_m_s": 50.0,
+      "cabin_rms_mean_m_s2": 0.2195,
+      "cabin_rms_p95_m_s2": 0.2769,
+      "tire_dlc_mean": 0.0342,
+      "sabot_g_mean": 13.84
+    },
+    {
+      "speed_m_s": 60.0,
+      "cabin_rms_mean_m_s2": 0.2515,
+      "cabin_rms_p95_m_s2": 0.3239,
+      "tire_dlc_mean": 0.0375,
+      "sabot_g_mean": 13.84
+    },
+    {
+      "speed_m_s": 70.0,
+      "cabin_rms_mean_m_s2": 0.2975,
+      "cabin_rms_p95_m_s2": 0.3865,
+      "tire_dlc_mean": 0.0406,
+      "sabot_g_mean": 13.84
+    }
+  ]
+}

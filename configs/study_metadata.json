@@ -1,0 +1,35 @@
+{
+  "project_name": "highway-dynamic-transfer-study",
+  "release_tag": "v1.0-phase1-tier1",
+  "title": "Maximum Safe Operating Velocity of Autonomous High-Speed Highway Parcel Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom: A Tier 1 Multi-Fidelity Multibody, Control, and Global Sensitivity Study",
+  "short_title": "Autonomous High-Speed Highway Parcel Transfer (Method 13, Tier 1)",
+  "author": "Andrew Dutton-Topper",
+  "author_role": "Sole Proprietor",
+  "affiliation": "Dutton-Topper Devices",
+  "target_venue_format": "IEEE Transactions on Intelligent Transportation Systems (IEEEtran)",
+  "study_phase": "Phase 1 (Tier 1 Reduced-Order Multi-Fidelity Study)",
+  "keywords": [
+    "Autonomous highway platooning",
+    "Dynamic parcel transfer",
+    "Pneumatic flying boom",
+    "14-DOF multibody vehicle dynamics",
+    "Cooperative adaptive cruise control",
+    "ISO 8608 Class A road excitation",
+    "ISO 2631-1 occupant vibration",
+    "Saltelli Sobol global sensitivity analysis",
+    "Multi-fidelity CFD/FSI handoff"
+  ],
+  "hardware_target": {
+    "machine": "Lenovo Legion 5i Pro",
+    "cpu": "Intel Core i7-12700H (6 P-cores + 8 E-cores, 20 threads)",
+    "ram_gb": 32,
+    "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU (8 GB VRAM, Hybrid Mode)",
+    "torch_num_threads": 4,
+    "cpu_max_workers": 6,
+    "vram_guardrail_gb": 6.0
+  },
+  "licenses": {
+    "code": "MIT",
+    "manuscript_and_figures": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,1086 @@
+{
+  "Config_P": {
+    "chassis": "Config_P",
+    "v_max_ref_m_s": 39.0,
+    "v_eval_m_s": 37.05,
+    "n_total_evals": 2816,
+    "metrics": {
+      "composite_utilization": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          0.0336,
+          0.0026,
+          0.2374,
+          0.1649,
+          0.0048,
+          0.0432,
+          0.0002,
+          -0.0,
+          0.1265,
+          0.298
+        ],
+        "S1_conf95": [
+          0.0519,
+          0.0186,
+          0.1147,
+          0.1203,
+          0.0132,
+          0.0467,
+          0.0009,
+          0.0,
+          0.0874,
+          0.1421
+        ],
+        "ST": [
+          0.0371,
+          0.0071,
+          0.29,
+          0.2353,
+          0.0023,
+          0.0515,
+          0.0,
+          0.0,
+          0.1465,
+          0.2927
+        ],
+        "ST_conf95": [
+          0.0104,
+          0.002,
+          0.1188,
+          0.0887,
+          0.0007,
+          0.0139,
+          0.0,
+          0.0,
+          0.0412,
+          0.0797
+        ],
+        "top_S2": [
+          {
+            "pair": "wind_yaw_deg x bumper_gap_m",
+            "S2": -0.0572,
+            "S2_conf95": 0.1797
+          },
+          {
+            "pair": "wind_speed_m_s x bumper_gap_m",
+            "S2": -0.0558,
+            "S2_conf95": 0.1841
+          },
+          {
+            "pair": "wind_speed_m_s x v2v_brake_lag_s",
+            "S2": -0.0489,
+            "S2_conf95": 0.1635
+          },
+          {
+            "pair": "wind_speed_m_s x rtk_lon_rms_m",
+            "S2": -0.0489,
+            "S2_conf95": 0.1633
+          },
+          {
+            "pair": "wind_speed_m_s x mu_bearing",
+            "S2": -0.0486,
+            "S2_conf95": 0.1633
+          }
+        ]
+      },
+      "cabin_nvh_rms": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          0.2366,
+          -0.0005,
+          0.1731,
+          0.121,
+          -0.0,
+          0.3997,
+          0.0,
+          -0.0,
+          -0.0061,
+          0.0001
+        ],
+        "S1_conf95": [
+          0.1158,
+          0.0014,
+          0.1092,
+          0.1113,
+          0.0,
+          0.1466,
+          0.0004,
+          0.0,
+          0.0095,
+          0.0063
+        ],
+        "ST": [
+          0.2525,
+          0.0,
+          0.1703,
+          0.1528,
+          0.0,
+          0.4767,
+          0.0,
+          0.0,
+          0.0013,
+          0.0005
+        ],
+        "ST_conf95": [
+          0.062,
+          0.0,
+          0.0563,
+          0.0587,
+          0.0,
+          0.1278,
+          0.0,
+          0.0,
+          0.0005,
+          0.0002
+        ],
+        "top_S2": [
+          {
+            "pair": "wind_yaw_deg x bumper_gap_m",
+            "S2": -0.1393,
+            "S2_conf95": 0.1586
+          },
+          {
+            "pair": "wind_yaw_deg x p_launch_pa",
+            "S2": -0.1391,
+            "S2_conf95": 0.1584
+          },
+          {
+            "pair": "wind_yaw_deg x v2v_brake_lag_s",
+            "S2": -0.1388,
+            "S2_conf95": 0.1595
+          },
+          {
+            "pair": "wind_yaw_deg x rtk_lon_rms_m",
+            "S2": -0.1388,
+            "S2_conf95": 0.1595
+          },
+          {
+            "pair": "wind_yaw_deg x mu_bearing",
+            "S2": -0.1388,
+            "S2_conf95": 0.1595
+          }
+        ]
+      },
+      "peak_roller_load_N": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          -0.0,
+          0.0,
+          0.3485,
+          0.2319,
+          0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          0.0,
+          0.2388
+        ],
+        "S1_conf95": [
+          0.0,
+          0.0,
+          0.1374,
+          0.1372,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1539
+        ],
+        "ST": [
+          0.0,
+          0.0,
+          0.4615,
+          0.3687,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3315
+        ],
+        "ST_conf95": [
+          0.0,
+          0.0,
+          0.199,
+          0.1503,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1122
+        ],
+        "top_S2": [
+          {
+            "pair": "wind_speed_m_s x wind_yaw_deg",
+            "S2": 0.065,
+            "S2_conf95": 0.2286
+          },
+          {
+            "pair": "wind_yaw_deg x v2v_brake_lag_s",
+            "S2": 0.0309,
+            "S2_conf95": 0.163
+          },
+          {
+            "pair": "wind_yaw_deg x rtk_lat_rms_m",
+            "S2": 0.0309,
+            "S2_conf95": 0.163
+          },
+          {
+            "pair": "wind_yaw_deg x rtk_lon_rms_m",
+            "S2": 0.0309,
+            "S2_conf95": 0.163
+          },
+          {
+            "pair": "wind_yaw_deg x mu_bearing",
+            "S2": 0.0309,
+            "S2_conf95": 0.163
+          }
+        ]
+      },
+      "min_abort_gap_m": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          -0.0,
+          0.0,
+          0.0001,
+          -0.0,
+          0.011,
+          0.0,
+          -0.001,
+          0.0,
+          -0.0005,
+          0.9903
+        ],
+        "S1_conf95": [
+          0.0001,
+          0.0001,
+          0.0003,
+          0.0003,
+          0.0275,
+          0.0,
+          0.002,
+          0.0,
+          0.0011,
+          0.2062
+        ],
+        "ST": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0123,
+          0.0,
+          0.0001,
+          0.0,
+          0.0,
+          0.9924
+        ],
+        "ST_conf95": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0032,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1799
+        ],
+        "top_S2": [
+          {
+            "pair": "rtk_lon_rms_m x bumper_gap_m",
+            "S2": 0.0026,
+            "S2_conf95": 0.0031
+          },
+          {
+            "pair": "v2v_brake_lag_s x bumper_gap_m",
+            "S2": 0.0025,
+            "S2_conf95": 0.0549
+          },
+          {
+            "pair": "rtk_lon_rms_m x mu_bearing",
+            "S2": 0.0012,
+            "S2_conf95": 0.0029
+          },
+          {
+            "pair": "rtk_lon_rms_m x p_launch_pa",
+            "S2": 0.0012,
+            "S2_conf95": 0.0029
+          },
+          {
+            "pair": "p_launch_pa x bumper_gap_m",
+            "S2": 0.0007,
+            "S2_conf95": 0.0019
+          }
+        ]
+      },
+      "peak_tire_dlc": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          0.968,
+          -0.0001,
+          0.012,
+          0.0124,
+          0.0,
+          0.0062,
+          0.001,
+          0.0,
+          0.0041,
+          0.0011
+        ],
+        "S1_conf95": [
+          0.1948,
+          0.0023,
+          0.0226,
+          0.0251,
+          0.0002,
+          0.0146,
+          0.0027,
+          0.0,
+          0.0185,
+          0.0116
+        ],
+        "ST": [
+          0.9725,
+          0.0001,
+          0.0091,
+          0.0107,
+          0.0,
+          0.004,
+          0.0001,
+          0.0,
+          0.0052,
+          0.0014
+        ],
+        "ST_conf95": [
+          0.1626,
+          0.0,
+          0.0027,
+          0.0051,
+          0.0,
+          0.0009,
+          0.0,
+          0.0,
+          0.0014,
+          0.0004
+        ],
+        "top_S2": [
+          {
+            "pair": "Gd_n0_m3 x p_launch_pa",
+            "S2": 0.0078,
+            "S2_conf95": 0.2385
+          },
+          {
+            "pair": "Gd_n0_m3 x rtk_lon_rms_m",
+            "S2": 0.0066,
+            "S2_conf95": 0.2391
+          },
+          {
+            "pair": "Gd_n0_m3 x m_parcel_kg",
+            "S2": 0.006,
+            "S2_conf95": 0.2377
+          },
+          {
+            "pair": "Gd_n0_m3 x v2v_brake_lag_s",
+            "S2": 0.0059,
+            "S2_conf95": 0.2384
+          },
+          {
+            "pair": "Gd_n0_m3 x mu_bearing",
+            "S2": 0.0059,
+            "S2_conf95": 0.2385
+          }
+        ]
+      },
+      "peak_sabot_g": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          0.0,
+          0.036,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6571,
+          0.283
+        ],
+        "S1_conf95": [
+          0.0,
+          0.0385,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1776,
+          0.1197
+        ],
+        "ST": [
+          0.0,
+          0.0355,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.7047,
+          0.2785
+        ],
+        "ST_conf95": [
+          0.0,
+          0.0098,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1595,
+          0.0671
+        ],
+        "top_S2": [
+          {
+            "pair": "p_launch_pa x bumper_gap_m",
+            "S2": 0.0237,
+            "S2_conf95": 0.2833
+          },
+          {
+            "pair": "m_parcel_kg x p_launch_pa",
+            "S2": -0.0038,
+            "S2_conf95": 0.078
+          },
+          {
+            "pair": "m_parcel_kg x wind_speed_m_s",
+            "S2": -0.0026,
+            "S2_conf95": 0.0658
+          },
+          {
+            "pair": "m_parcel_kg x wind_yaw_deg",
+            "S2": -0.0026,
+            "S2_conf95": 0.0658
+          },
+          {
+            "pair": "m_parcel_kg x v2v_brake_lag_s",
+            "S2": -0.0026,
+            "S2_conf95": 0.0658
+          }
+        ]
+      }
+    }
+  },
+  "Config_H": {
+    "chassis": "Config_H",
+    "v_max_ref_m_s": 49.0,
+    "v_eval_m_s": 46.55,
+    "n_total_evals": 2816,
+    "metrics": {
+      "composite_utilization": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          0.0233,
+          0.0038,
+          0.1565,
+          0.0772,
+          0.0081,
+          0.0389,
+          0.0009,
+          -0.0,
+          0.1374,
+          0.3839
+        ],
+        "S1_conf95": [
+          0.0377,
+          0.0192,
+          0.1043,
+          0.1013,
+          0.016,
+          0.0505,
+          0.0056,
+          0.0,
+          0.0883,
+          0.1742
+        ],
+        "ST": [
+          0.0197,
+          0.0074,
+          0.2503,
+          0.1828,
+          0.0034,
+          0.0606,
+          0.0006,
+          0.0,
+          0.1483,
+          0.4155
+        ],
+        "ST_conf95": [
+          0.0054,
+          0.0021,
+          0.1189,
+          0.0798,
+          0.001,
+          0.0189,
+          0.0002,
+          0.0,
+          0.0423,
+          0.1204
+        ],
+        "top_S2": [
+          {
+            "pair": "wind_yaw_deg x rtk_lat_rms_m",
+            "S2": 0.0503,
+            "S2_conf95": 0.1362
+          },
+          {
+            "pair": "wind_speed_m_s x wind_yaw_deg",
+            "S2": 0.031,
+            "S2_conf95": 0.1709
+          },
+          {
+            "pair": "wind_speed_m_s x v2v_brake_lag_s",
+            "S2": -0.0265,
+            "S2_conf95": 0.1546
+          },
+          {
+            "pair": "wind_speed_m_s x mu_bearing",
+            "S2": -0.0261,
+            "S2_conf95": 0.1547
+          },
+          {
+            "pair": "wind_speed_m_s x rtk_lon_rms_m",
+            "S2": -0.0253,
+            "S2_conf95": 0.1546
+          }
+        ]
+      },
+      "cabin_nvh_rms": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          0.1575,
+          -0.0007,
+          0.0623,
+          0.0399,
+          0.0,
+          0.6504,
+          0.0,
+          0.0,
+          -0.0032,
+          0.0003
+        ],
+        "S1_conf95": [
+          0.0872,
+          0.0011,
+          0.0621,
+          0.0639,
+          0.0,
+          0.184,
+          0.0003,
+          0.0,
+          0.0058,
+          0.0081
+        ],
+        "ST": [
+          0.1392,
+          0.0,
+          0.1017,
+          0.1031,
+          0.0,
+          0.6682,
+          0.0,
+          0.0,
+          0.0006,
+          0.0009
+        ],
+        "ST_conf95": [
+          0.0341,
+          0.0,
+          0.0362,
+          0.0411,
+          0.0,
+          0.1615,
+          0.0,
+          0.0,
+          0.0002,
+          0.0003
+        ],
+        "top_S2": [
+          {
+            "pair": "wind_yaw_deg x v2v_brake_lag_s",
+            "S2": 0.1087,
+            "S2_conf95": 0.1186
+          },
+          {
+            "pair": "wind_yaw_deg x rtk_lon_rms_m",
+            "S2": 0.1086,
+            "S2_conf95": 0.1186
+          },
+          {
+            "pair": "wind_yaw_deg x mu_bearing",
+            "S2": 0.1086,
+            "S2_conf95": 0.1186
+          },
+          {
+            "pair": "wind_yaw_deg x bumper_gap_m",
+            "S2": 0.1073,
+            "S2_conf95": 0.1174
+          },
+          {
+            "pair": "wind_yaw_deg x p_launch_pa",
+            "S2": 0.1063,
+            "S2_conf95": 0.1182
+          }
+        ]
+      },
+      "peak_roller_load_N": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          0.0,
+          0.0,
+          0.3481,
+          0.2222,
+          -0.0,
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          0.2512
+        ],
+        "S1_conf95": [
+          0.0,
+          0.0,
+          0.1401,
+          0.1373,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1636
+        ],
+        "ST": [
+          0.0,
+          0.0,
+          0.468,
+          0.3543,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.3541
+        ],
+        "ST_conf95": [
+          0.0,
+          0.0,
+          0.2084,
+          0.1468,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1209
+        ],
+        "top_S2": [
+          {
+            "pair": "wind_speed_m_s x wind_yaw_deg",
+            "S2": 0.0529,
+            "S2_conf95": 0.2316
+          },
+          {
+            "pair": "wind_yaw_deg x bumper_gap_m",
+            "S2": 0.032,
+            "S2_conf95": 0.1929
+          },
+          {
+            "pair": "wind_speed_m_s x v2v_brake_lag_s",
+            "S2": -0.0303,
+            "S2_conf95": 0.2066
+          },
+          {
+            "pair": "wind_speed_m_s x rtk_lat_rms_m",
+            "S2": -0.0303,
+            "S2_conf95": 0.2066
+          },
+          {
+            "pair": "wind_speed_m_s x rtk_lon_rms_m",
+            "S2": -0.0303,
+            "S2_conf95": 0.2066
+          }
+        ]
+      },
+      "min_abort_gap_m": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          -0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0156,
+          -0.0,
+          0.0026,
+          0.0,
+          -0.0006,
+          0.9807
+        ],
+        "S1_conf95": [
+          0.0,
+          0.0001,
+          0.0,
+          0.0,
+          0.0322,
+          0.0,
+          0.0125,
+          0.0,
+          0.0011,
+          0.2057
+        ],
+        "ST": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0171,
+          0.0,
+          0.0027,
+          0.0,
+          0.0,
+          0.9826
+        ],
+        "ST_conf95": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0043,
+          0.0,
+          0.0006,
+          0.0,
+          0.0,
+          0.1803
+        ],
+        "top_S2": [
+          {
+            "pair": "v2v_brake_lag_s x bumper_gap_m",
+            "S2": 0.0028,
+            "S2_conf95": 0.0643
+          },
+          {
+            "pair": "rtk_lon_rms_m x mu_bearing",
+            "S2": 0.0025,
+            "S2_conf95": 0.0176
+          },
+          {
+            "pair": "rtk_lon_rms_m x p_launch_pa",
+            "S2": 0.0025,
+            "S2_conf95": 0.0176
+          },
+          {
+            "pair": "p_launch_pa x bumper_gap_m",
+            "S2": 0.0012,
+            "S2_conf95": 0.002
+          },
+          {
+            "pair": "rtk_lon_rms_m x bumper_gap_m",
+            "S2": 0.0004,
+            "S2_conf95": 0.0243
+          }
+        ]
+      },
+      "peak_tire_dlc": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          0.9858,
+          -0.0007,
+          0.0039,
+          0.0027,
+          0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          0.0019,
+          -0.0004
+        ],
+        "S1_conf95": [
+          0.2054,
+          0.0021,
+          0.0183,
+          0.0168,
+          0.0,
+          0.004,
+          0.0001,
+          0.0,
+          0.0189,
+          0.0135
+        ],
+        "ST": [
+          0.9856,
+          0.0001,
+          0.0055,
+          0.0047,
+          0.0,
+          0.0003,
+          0.0,
+          0.0,
+          0.0052,
+          0.0019
+        ],
+        "ST_conf95": [
+          0.1689,
+          0.0,
+          0.0017,
+          0.002,
+          0.0,
+          0.0001,
+          0.0,
+          0.0,
+          0.0015,
+          0.0005
+        ],
+        "top_S2": [
+          {
+            "pair": "p_launch_pa x bumper_gap_m",
+            "S2": 0.0037,
+            "S2_conf95": 0.0265
+          },
+          {
+            "pair": "Gd_n0_m3 x bumper_gap_m",
+            "S2": 0.0029,
+            "S2_conf95": 0.2316
+          },
+          {
+            "pair": "Gd_n0_m3 x p_launch_pa",
+            "S2": 0.0026,
+            "S2_conf95": 0.2321
+          },
+          {
+            "pair": "Gd_n0_m3 x wind_speed_m_s",
+            "S2": -0.0024,
+            "S2_conf95": 0.2331
+          },
+          {
+            "pair": "Gd_n0_m3 x wind_yaw_deg",
+            "S2": 0.0024,
+            "S2_conf95": 0.2345
+          }
+        ]
+      },
+      "peak_sabot_g": {
+        "names": [
+          "Gd_n0_m3",
+          "m_parcel_kg",
+          "wind_speed_m_s",
+          "wind_yaw_deg",
+          "v2v_brake_lag_s",
+          "rtk_lat_rms_m",
+          "rtk_lon_rms_m",
+          "mu_bearing",
+          "p_launch_pa",
+          "bumper_gap_m"
+        ],
+        "S1": [
+          0.0,
+          0.036,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6571,
+          0.283
+        ],
+        "S1_conf95": [
+          0.0,
+          0.0385,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1776,
+          0.1197
+        ],
+        "ST": [
+          0.0,
+          0.0355,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.7047,
+          0.2785
+        ],
+        "ST_conf95": [
+          0.0,
+          0.0098,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1595,
+          0.0671
+        ],
+        "top_S2": [
+          {
+            "pair": "p_launch_pa x bumper_gap_m",
+            "S2": 0.0237,
+            "S2_conf95": 0.2833
+          },
+          {
+            "pair": "m_parcel_kg x p_launch_pa",
+            "S2": -0.0038,
+            "S2_conf95": 0.078
+          },
+          {
+            "pair": "m_parcel_kg x wind_speed_m_s",
+            "S2": -0.0026,
+            "S2_conf95": 0.0658
+          },
+          {
+            "pair": "m_parcel_kg x wind_yaw_deg",
+            "S2": -0.0026,
+            "S2_conf95": 0.0658
+          },
+          {
+            "pair": "m_parcel_kg x v2v_brake_lag_s",
+            "S2": -0.0026,
+            "S2_conf95": 0.0658
+          }
+        ]
+      }
+    }
+  }
+}

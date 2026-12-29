@@ -1,0 +1,28 @@
+parameter,symbol,nominal_value,uncertainty_range,units,subsystem,provenance_source,verification_gate
+Parcel mass,m_p,4.536,[4.00; 4.54],kg,Parcel,10 lb conservative baseline resolving 4 kg / 10 lb spec,Sobol sweep + Sabot energy test
+Parcel length x diameter,L_p x D_p,0.36 x 0.14,fixed,m,Parcel,Aerodynamic burrito-cylinder geometry specification,Trade-space screening & bore clearance
+Parcel fragility ceilings,a_p_max,15 / 50,tier-dependent,g,Parcel,Delicate (15 g) vs rugged (50 g) payload shock limits,Polytropic cushion & gate arrest checks
+Road roughness PSD (Class A),G_d(n_0),3.5e-6,[2.2e-6; 4.9e-6],m^3,Road,ISO 8608:2016 Class A fresh asphalt (IRI 0.8-1.2 m/km; G_d(Omega_0)=G_d(n_0)/15.9155),pytest ISO 8608 waviness & IRI [0.8; 1.2]
+Road roughness PSD (Class B / C),G_d(n_0),64e-6 / 256e-6,Regime 3A / 3B,m^3,Road,ISO 8608:2016 Class B (IRI ~4.3) & Class C (IRI ~8.6) theater MSRs,Regime 3 theater sweeps
+Dry / dusty asphalt friction,mu_road,0.95 / 0.70,Regime 1-2 / Regime 3,-,Road,Fresh dry asphalt (0.95) vs dusty theater MSR (0.70; traction ceiling 6.87 m/s^2),Pacejka tire peak force & scaled braking
+Optical EW-resilient abort lag,Delta_tau_opt,0.015,[0.012; 0.018],s,Control/Abort,5 ms narrow-beam optical/IR feedforward + 10 ms differential actuator mismatch (Regimes 2-3),H6 160 mph expressway & theater sweeps
+Receiver nose dead plenum,V_dead,0.052,fixed nominal,m^3,Pneumatic Sabot,52 L adiabatic cushion plenum sizing (<15 g delicate catch; packaging constraint),Gate 5 energy + pre-sweep rebound check
+Vehicle curb mass,m_veh,2000,fixed nominal,kg,14-DOF EV,Representative autonomous delivery EV / passenger crossover,14-DOF understeer & wheel-hop checks
+Wheel-hop eigenfrequency,f_wh,11.5,[10.0; 14.0],Hz,14-DOF EV,45 kg unsprung mass on 235 kN/m radial tire stiffness,pytest 14-DOF wheel-hop frequency check
+Drivetrain & brake lag,tau_act,0.100,fixed nominal,s,14-DOF EV,First-order electro-hydraulic / regenerative actuator lag,Abort closing distance check
+Tire speed ceilings (P / H),V_tire,75.0 / 83.3,config-dependent,m/s,14-DOF EV,ETRTO W-rated (270 km/h) vs Y-rated (300 km/h),Hard speed envelope constraint
+V2V + brake abort lag,Delta_tau,0.050,[0.010; 0.100],s,Control/Abort,CACC V2V latency (10-30 ms) + brake actuation dead-time,pytest analytical Delta_x within 1%
+RTK-GNSS/LiDAR pose noise,sigma_lat / sigma_lon,0.05 / 0.08,[0.03-0.08; 0.05-0.12],m,Control,Automotive RTK-GNSS + LiDAR localization RMS,Sobol sweep
+Optical bell-mouth tracking,sigma_opt,0.002,[0.001; 0.003],m,Control,Short-range optical/magnetic relative tip sensing,Boom collar alignment telemetry
+Nominal bumper gap,g_0,2.50,[1.50; 3.00],m,Method 13 Boom,Close-platoon sheltered wake cavity geometry,Sobol sweep & handoff export
+Carbon boom ID / OD,D_i / D_o,0.144 / 0.170,fixed,m,Method 13 Boom,Parcel clearance (2 mm radial) + carbon wall thickness,Euler-Bernoulli bending & aero drag
+Telescoping axial stroke,S_tel,0.60,fixed,m,Method 13 Boom,Zero-axial-stiffness longitudinal decoupling range,Full 5 s stroke margin telemetry
+Bearing friction (13A / 13B),mu_b,0.25 / 0.010,[0.15-0.35; 0.005-0.015],-,Method 13 Boom,Dry polymer bushings vs preloaded linear roller guides,pytest Euler-Bernoulli N=M/L_overlap
+Minimum overlap (13A / 13B),L_overlap,0.40 / 0.45,variant-dependent,m,Method 13 Boom,Telescoping section engagement under crosswind bending,pytest Euler-Bernoulli binding check
+Pneumatic launch pressure,P_launch,20000,[12000; 35000],Pa,Pneumatic Sabot,20 kPa gauge over 0.144 m bore -> 325.7 N gross thrust,Polytropic cushion energy test
+Sliding seal friction,F_seal,22.0,fixed nominal,N,Pneumatic Sabot,Low-friction PTFE/elastomer sabot seal drag,Net thrust 303.7 N (6.83 g nominal)
+Polytropic gas exponent,gamma,1.4,fixed,-,Pneumatic Sabot,Adiabatic diatomic air compression in receiver cushion,pytest energy conservation within 1%
+Platoon wake drag reduction,Delta_CD,0.22,gap-dependent,-,Aero-Wake,Close-platoon bluff-body wake sheltering (1.5-2.5 m),Tier 2 OpenFOAM IDDES handoff target
+Steady crosswind baseline,V_wind,0.0 / 8.0,[0.0; 10.0],m/s,Aero-Wake,Calm vs 8 m/s crosswind (~6.5 deg yaw at 70 m/s),Tier 2 CFD & Tier 3 FSI handoff
+ISO 2631-1 cabin RMS limits,a_w_rms,0.315 / 0.63,comfort / upper,m/s^2,Safety/NVH,ISO 2631-1:1997 W_k / W_d frequency-weighted RMS bounds,Online 1000 Hz IIR filter + H1 test
+Lead asymmetric brake cap,a_lead_cap,7.2,Case 2 mitigation,m/s^2,Emergency Abort,Software cap vs 8.5 m/s^2 follower (>=1.3 m/s^2 margin),H2 / H3 evaluation

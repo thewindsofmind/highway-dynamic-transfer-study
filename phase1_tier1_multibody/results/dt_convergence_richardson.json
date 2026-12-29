@@ -1,0 +1,61 @@
+{
+  "speed_m_s": 70.0,
+  "n_seeds": 50,
+  "dts_s": [
+    0.002,
+    0.001,
+    0.0005
+  ],
+  "metrics": [
+    {
+      "metric": "cabin_rms_m_s2",
+      "mean_dt_0p002": 0.483262,
+      "mean_dt_0p001": 0.483142,
+      "mean_dt_0p0005": 0.48281,
+      "rel_diff_2ms_vs_1ms_pct": 0.0248,
+      "rel_diff_1ms_vs_0p5ms_pct": 0.0689,
+      "empirical_order_p": 4.0,
+      "richardson_error_bound_pct": 0.0046
+    },
+    {
+      "metric": "peak_roller_N",
+      "mean_dt_0p002": 831.920837,
+      "mean_dt_0p001": 832.250854,
+      "mean_dt_0p0005": 832.369934,
+      "rel_diff_2ms_vs_1ms_pct": 0.0396,
+      "rel_diff_1ms_vs_0p5ms_pct": 0.0143,
+      "empirical_order_p": 1.47,
+      "richardson_error_bound_pct": 0.0081
+    },
+    {
+      "metric": "peak_sabot_g",
+      "mean_dt_0p002": 42.494572,
+      "mean_dt_0p001": 42.494572,
+      "mean_dt_0p0005": 42.494572,
+      "rel_diff_2ms_vs_1ms_pct": 0.0,
+      "rel_diff_1ms_vs_0p5ms_pct": 0.0,
+      "empirical_order_p": 4.0,
+      "richardson_error_bound_pct": 0.0
+    },
+    {
+      "metric": "min_bumper_gap_m",
+      "mean_dt_0p002": 2.453743,
+      "mean_dt_0p001": 2.45356,
+      "mean_dt_0p0005": 2.45353,
+      "rel_diff_2ms_vs_1ms_pct": 0.0075,
+      "rel_diff_1ms_vs_0p5ms_pct": 0.0012,
+      "empirical_order_p": 2.63,
+      "richardson_error_bound_pct": 0.0002
+    },
+    {
+      "metric": "peak_tire_dlc",
+      "mean_dt_0p002": 0.043199,
+      "mean_dt_0p001": 0.043198,
+      "mean_dt_0p0005": 0.043199,
+      "rel_diff_2ms_vs_1ms_pct": 0.002,
+      "rel_diff_1ms_vs_0p5ms_pct": 0.0011,
+      "empirical_order_p": 0.82,
+      "richardson_error_bound_pct": 0.0011
+    }
+  ]
+}

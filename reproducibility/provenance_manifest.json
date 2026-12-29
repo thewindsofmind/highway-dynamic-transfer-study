@@ -1,0 +1,141 @@
+{
+  "project": "highway-dynamic-transfer-study",
+  "release_tag": "v1.0-phase1-tier1",
+  "author": "Andrew Dutton-Topper",
+  "affiliation": "Dutton-Topper Devices",
+  "stages": {
+    "screen": {
+      "timestamp_utc": "2026-12-28T22:25:06.423904+00:00",
+      "wall_clock_s": 0.003,
+      "n_methods": 14
+    },
+    "verify": {
+      "timestamp_utc": "2026-12-28T23:07:27.792184+00:00",
+      "wall_clock_s": 137.268,
+      "pytest_exit_code": 0
+    },
+    "pre_sweep_sanity": {
+      "timestamp_utc": "2026-12-28T22:43:59.560540+00:00",
+      "valve_10_90_ms": 2.636,
+      "cushion_2hw_mm": 5.0,
+      "nominal_sabot_peak_g": 13.827,
+      "nominal_sabot_peak_v_m_s": 12.889,
+      "final_sabot_pos_m": 1.934,
+      "final_sabot_rebound_vel_m_s": -0.0,
+      "receiver_dead_plenum_L": 52.0,
+      "rtk_unit_lat_rms": 1.0014,
+      "rtk_unit_lon_rms": 1.0,
+      "aero_front_lift": {
+        "Config_P": {
+          "60ms": {
+            "cl_front_eff": 0.5168,
+            "lift_front_N": 3133.5,
+            "lift_rear_N": 606.4,
+            "front_axle_unload_pct": 30.8
+          },
+          "75ms": {
+            "cl_front_eff": 0.786,
+            "lift_front_N": 7447.1,
+            "lift_rear_N": 947.5,
+            "front_axle_unload_pct": 73.2
+          }
+        },
+        "Config_H": {
+          "60ms": {
+            "cl_front_eff": -0.02,
+            "lift_front_N": -121.3,
+            "lift_rear_N": -242.6,
+            "front_axle_unload_pct": -1.2
+          },
+          "75ms": {
+            "cl_front_eff": -0.02,
+            "lift_front_N": -189.5,
+            "lift_rear_N": -379.0,
+            "front_axle_unload_pct": -1.9
+          }
+        }
+      },
+      "cuda_500seed_cold_s": 20.73,
+      "cuda_500seed_cached_road_s": 20.57,
+      "cuda_500seed_peak_vram_gb": 1.625,
+      "estimated_stage_b_minutes": 82.3
+    },
+    "full_sweep": {
+      "timestamp_utc": "2026-12-29T03:02:25.399224+00:00",
+      "wall_clock_s": 14096.909,
+      "n_scenarios": 64,
+      "peak_vram_gb": 1.6,
+      "elapsed_s": 14096.91
+    },
+    "sobol": {
+      "timestamp_utc": "2026-12-29T03:23:44.981251+00:00",
+      "wall_clock_s": 544.414,
+      "n_total_evals_per_chassis": 2816,
+      "peak_vram_gb": 1.6,
+      "elapsed_s": 544.4
+    },
+    "convergence": {
+      "timestamp_utc": "2026-12-29T03:08:11.891130+00:00",
+      "wall_clock_s": 68.509,
+      "elapsed_s": 68.51,
+      "peak_vram_gb": 0.532,
+      "n_seeds": 50
+    },
+    "export_handoff": {
+      "timestamp_utc": "2026-12-29T03:10:12.516243+00:00",
+      "wall_clock_s": 120.581,
+      "n_handoff_corner_cases": 7
+    },
+    "build_paper": {
+      "timestamp_utc": "2026-12-29T03:26:10.541876+00:00",
+      "wall_clock_s": 11.399,
+      "n_figures": 7,
+      "figure_files": [
+        "fig1_method13_schematic.pdf",
+        "fig2_trade_space_comparison.pdf",
+        "fig3_regime1_vmax_matrix.pdf",
+        "fig4_three_regime_ladder.pdf",
+        "fig5_failure_mode_phase_curves.pdf",
+        "fig6_sobol_tornado.pdf",
+        "fig7_diagnostic_traces_100hz.pdf"
+      ],
+      "manuscript_tex": "C:\\Users\\white\\Antigravity\\highway-dynamic-transfer-study\\paper\\manuscript.tex",
+      "manuscript_pdf_compiled": true,
+      "compiler_used": "C:\\Users\\white\\Tools\\tectonic\\tectonic.exe",
+      "hypotheses_verdicts": {
+        "H1": "CONFIRMED",
+        "H2": "CONFIRMED",
+        "H3": "CONFIRMED",
+        "H4": "CONFIRMED",
+        "H5": "CONFIRMED",
+        "H6": "CONFIRMED"
+      }
+    }
+  },
+  "updated_utc": "2026-12-29T03:26:09.297212+00:00",
+  "git_commit": "not_initialized_or_git_unavailable",
+  "hardware": {
+    "machine": "Lenovo Legion 5i Pro",
+    "cpu_audited": "12th Gen Intel(R) Core(TM) i7-12700H (6 P-cores + 8 E-cores)",
+    "os": "Windows 11 (10.0.26300)",
+    "python_version": "3.12.10",
+    "torch_num_threads": 4,
+    "cpu_max_workers": 6,
+    "nvidia_smi": {
+      "gpu_name": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "vram_total_mib": 8192.0,
+      "driver_version": "621.47",
+      "gpu_temp_c": 39.94,
+      "gpu_power_w": 31.06
+    }
+  },
+  "libraries": {
+    "torch": "2.14.1+cu126",
+    "cuda_available": true,
+    "cuda_version": "12.6",
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  }
+}

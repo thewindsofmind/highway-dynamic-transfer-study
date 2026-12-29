@@ -1,0 +1,6 @@
+metric,mean_dt_0p002,mean_dt_0p001,mean_dt_0p0005,rel_diff_2ms_vs_1ms_pct,rel_diff_1ms_vs_0p5ms_pct,empirical_order_p,richardson_error_bound_pct
+cabin_rms_m_s2,0.483262,0.483142,0.48281,0.0248,0.0689,4.0,0.0046
+peak_roller_N,831.920837,832.250854,832.369934,0.0396,0.0143,1.47,0.0081
+peak_sabot_g,42.494572,42.494572,42.494572,0.0,0.0,4.0,0.0
+min_bumper_gap_m,2.453743,2.45356,2.45353,0.0075,0.0012,2.63,0.0002
+peak_tire_dlc,0.043199,0.043198,0.043199,0.002,0.0011,0.82,0.0011
