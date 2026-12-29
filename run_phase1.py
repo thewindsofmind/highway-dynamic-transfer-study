@@ -26,8 +26,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--full-sweep", action="store_true", help="Run GPU-batched V_max speed envelope sweeps + curve ablation")
     p.add_argument("--sobol", action="store_true", help="Run chunked Saltelli Sobol global sensitivity analysis")
     p.add_argument("--convergence", action="store_true", help="Run dt = 0.002/0.001/0.0005 s Richardson convergence study")
-    p.add_argument("--export-handoff", action="store_true", help="Export 6 critical corner cases for Tier 2 CFD & Tier 3 FSI")
-    p.add_argument("--build-paper", action="store_true", help="Build 6 vector figures, IEEEtran manuscript, and BibTeX")
+    p.add_argument("--export-handoff", action="store_true", help="Export 7 critical corner cases for Tier 2 CFD & Tier 3 FSI")
+    p.add_argument("--build-paper", action="store_true", help="Build 7 vector figures, IEEEtran manuscript, and BibTeX")
     p.add_argument("--all", action="store_true", help="Run all Phase 1 stages end-to-end")
     return p.parse_args()
 

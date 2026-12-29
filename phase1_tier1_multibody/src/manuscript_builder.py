@@ -566,6 +566,10 @@ def build_manuscript_package(repo_root: Path, configs: Dict[str, Any]) -> Dict[s
 \usepackage{placeins}
 \usepackage{url}
 \usepackage{cite}
+\renewcommand{\dbltopfraction}{0.85}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\dblfloatpagefraction}{0.75}
+\makeatletter\newcommand{\settablecaptype}{\def\@captype{table}}\makeatother
 \raggedbottom
 
 \begin{document}
@@ -573,7 +577,7 @@ def build_manuscript_package(repo_root: Path, configs: Dict[str, Any]) -> Dict[s
 \title{Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom: A Tier 1 Multi-Fidelity Multibody, Control, and Global Sensitivity Study}
 
 \author{Andrew~Dutton-Topper,~\IEEEmembership{Sole Proprietor, Dutton-Topper Devices}%
-\thanks{A. Dutton-Topper is with Dutton-Topper Devices. This document represents Release \texttt{v1.0.1-phase1-tier1} (superseding \texttt{v1.0-phase1-tier1}) of the open-source multi-fidelity validation repository \texttt{highway-dynamic-transfer-study}. Simulation code is MIT-licensed; manuscript text and figures are licensed under CC-BY-4.0.}}
+\thanks{A. Dutton-Topper is with Dutton-Topper Devices. This document represents Release \texttt{v1.0.2-phase1-tier1} (superseding earlier \texttt{v1.0-phase1-tier1} and \texttt{v1.0.1-phase1-tier1} tags) of the open-source multi-fidelity validation repository \texttt{highway-dynamic-transfer-study}. Simulation code is MIT-licensed; manuscript text and figures are licensed under CC-BY-4.0.}}
 
 \markboth{IEEE Transactions on Intelligent Transportation Systems (Phase 1 / Tier 1 Preprint Draft)}{Dutton-Topper: Autonomous High-Speed Highway Payload Transfer (Method 13)}
 
@@ -789,7 +793,7 @@ Table~\ref{tab:sobol} and Fig.~\ref{fig:sobol} present first-order ($S_1$) and t
 
 \begin{table*}[t]
 \centering
-\caption{Saltelli Sobol Global Sensitivity Indices ($S_1, S_T \pm 95\%$ Bootstrap CI, 1,000 Resamples) on Composite Safety Utilization at $0.95\,V_{\max}$ (Config~P: @@SOBOL_VP@@~m/s; Config~H: @@SOBOL_VH@@~m/s)}
+\caption{Saltelli Sobol Global Sensitivity Indices ($S_1, S_T \pm 95\%$ Bootstrap CI, 1,000 Resamples, Common Random Numbers) on Composite Safety Utilization Under Regime~1, Variant~13B, Abort~Case~2 at $0.95\,V_{\max}$ (Config~P: @@SOBOL_VP@@~m/s; Config~H: @@SOBOL_VH@@~m/s)}
 \label{tab:sobol}
 \scriptsize
 \setlength{\tabcolsep}{5.0pt}
@@ -805,18 +809,17 @@ Parameter & Units & Config~P $S_1$ & Config~P $S_T$ & Config~H $S_1$ & Config~H 
 \begin{figure*}[t]
 \centering
 \includegraphics[width=0.92\textwidth]{figures/fig6_sobol_tornado.pdf}
-\caption{Saltelli Sobol $S_1$ and $S_T$ tornado charts with 95\% bootstrap CIs for Config~P + 13B ($@@SOBOL_VP@@$~m/s) and Config~H + 13B ($@@SOBOL_VH@@$~m/s) on fresh ISO~8608 Class~A asphalt.}
+\caption{Saltelli Sobol $S_1$ and $S_T$ tornado charts with 95\% bootstrap CIs (Common Random Numbers, Regime~1, Variant~13B, Abort~Case~2) for Config~P + 13B ($@@SOBOL_VP@@$~m/s) and Config~H + 13B ($@@SOBOL_VH@@$~m/s) on fresh ISO~8608 Class~A asphalt.}
 \label{fig:sobol}
 \end{figure*}
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.88\textwidth]{figures/fig7_diagnostic_traces_100hz.pdf}
+\includegraphics[width=0.86\textwidth]{figures/fig7_diagnostic_traces_100hz.pdf}
 \caption{100~Hz diagnostic failure-onset traces contrasting $V_{\max}$ (compliant) against $V_{\max} + 2.5$~m/s (Config~H + 13A, 8~m/s crosswind, Abort~Case~2) across bumper gap, bearing binding force, sabot acceleration, ISO~2631-1 cabin acceleration, and front-tire load deviation.}
 \label{fig:traces}
 \end{figure*}
 
-\FloatBarrier
 \section{Engineering Discussion, Operational Constraints, Scope Boundary, and Threats to Validity}
 
 \subsection{Three Physical Constraints Governing Intact 160~mph (71.5~m/s) Operations}
@@ -836,8 +839,10 @@ Method~13 is designed specifically for low-volume, time-critical transfers of st
 \subsection{Multi-Fidelity Limitations and Threats to Validity}
 Tier~1 necessarily idealizes three-dimensional unsteady bluff-body wakes via parameterized Strouhal vortex-shedding surrogates and assumes uniform road friction without localized potholes, standing water, or ice. Uncommanded catastrophic lead faults (Abort~Case~3, e.g., front tire blowout or axle seizure bypassing software brake caps) remain an irreducible safety floor requiring operational risk acceptance or minimum standoff separation outside the active $\approx 0.4$~s launch window. High-speed tire thermal standing waves above 70~m/s require Y-rated carcass verification beyond Pacejka steady-state curves. These modeled simplifications are intentionally bounded within the four-tier roadmap: the 7 critical corner cases exported in Table~\ref{tab:handoff} directly parameterize downstream Tier~2 nested OpenFOAM IDDES/SBES or LBM CFD (Stage~1 macroscopic platoon wake and Stage~2 boom/collar sub-domain) and Tier~3 one-way CalculiX / targeted two-way preCICE FSI prior to Tier~4 moving-belt wind-tunnel and proving-ground trials.
 
-\begin{table*}[t]
-\centering
+\FloatBarrier
+\twocolumn[{%
+\begin{center}
+\settablecaptype
 \caption{Automated Phase 2 (Tier 2 OpenFOAM IDDES CFD) and Phase 3 (Tier 3 CalculiX/preCICE FSI) Critical Corner-Case Handoff Summary}
 \label{tab:handoff}
 \scriptsize
@@ -849,10 +854,12 @@ Corner Case ID & $V_\infty$ (m/s) & Yaw $\beta$ (deg) & Wake Shift $\Delta y_w$ 
 @@HANDOFF_ROWS@@
 \bottomrule
 \end{tabular}
-\end{table*}
+\end{center}
+\vspace{1.0em}
+}]
 
 \section{Conclusion, Handoff Summary, and Open Reproducibility}
-This Phase~1 (Tier~1) study established rigorous, verified, statistically bounded operating envelopes for Method~13 across three operational regimes, confirming that an EW-resilient 5~ms optical/IR link with Variant~13B linear roller guides sustains intact expressway transfers up to $@@V_R2_AB1_W8@@$~m/s ($@@V_R2_AB1_W8_MPH@@$~mph) in 8~m/s crosswind and $@@V_R2_AB1_W0@@$~m/s ($@@V_R2_AB1_W0_MPH@@$~mph, Y-rated tire ceiling) in calm air, while preserving unmanned tactical resupply envelopes of $\ge @@V_R3A_H_W8@@$~m/s (right-censored on Class~B) and $@@V_R3B_H_W8@@$~m/s (Class~C) on dusty theater roads ($\mu=0.70$). Table~\ref{tab:handoff} summarizes the 7 automatically exported critical corner points saved to \texttt{phase1\_tier1\_multibody/handoff/} for Phase~2 CFD and Phase~3 FSI validation. All configurations, scripts, 8-gate \texttt{pytest} verification checks, summary CSVs, vector figures, and hardware/seed provenance (\texttt{reproducibility/provenance\_manifest.json}) are published in release \texttt{v1.0.1-phase1-tier1} of \texttt{highway-dynamic-transfer-study} for one-command reproduction via \texttt{python run\_phase1.py -{}-all}.
+This Phase~1 (Tier~1) study established rigorous, verified, statistically bounded operating envelopes for Method~13 across three operational regimes, confirming that an EW-resilient 5~ms optical/IR link with Variant~13B linear roller guides sustains intact expressway transfers up to $@@V_R2_AB1_W8@@$~m/s ($@@V_R2_AB1_W8_MPH@@$~mph) in 8~m/s crosswind and $@@V_R2_AB1_W0@@$~m/s ($@@V_R2_AB1_W0_MPH@@$~mph, Y-rated tire ceiling) in calm air, while preserving unmanned tactical resupply envelopes of $\ge @@V_R3A_H_W8@@$~m/s (right-censored on Class~B) and $@@V_R3B_H_W8@@$~m/s (Class~C) on dusty theater roads ($\mu=0.70$). Table~\ref{tab:handoff} summarizes the 7 automatically exported critical corner points saved to \texttt{phase1\_tier1\_multibody/handoff/} for Phase~2 CFD and Phase~3 FSI validation. All configurations, scripts, 8-gate \texttt{pytest} verification checks, summary CSVs, vector figures, and hardware/seed provenance (\texttt{reproducibility/provenance\_manifest.json}) are published in release \texttt{v1.0.2-phase1-tier1} of \texttt{highway-dynamic-transfer-study} for one-command reproduction via \texttt{python run\_phase1.py -{}-all}.
 
 \bibliographystyle{IEEEtran}
 \bibliography{references}
@@ -903,7 +910,7 @@ This Phase~1 (Tier~1) study established rigorous, verified, statistically bounde
         "# Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom",
         "",
         "**Author:** Andrew Dutton-Topper (Sole Proprietor, Dutton-Topper Devices)  ",
-        "**Release:** `v1.0.1-phase1-tier1` (superseding `v1.0-phase1-tier1`) | **Target Venue:** *IEEE Transactions on Intelligent Transportation Systems* (`IEEEtran`)  ",
+        "**Release:** `v1.0.2-phase1-tier1` (superseding `v1.0-phase1-tier1` and `v1.0.1-phase1-tier1`) | **Target Venue:** *IEEE Transactions on Intelligent Transportation Systems* (`IEEEtran`)  ",
         "**Licenses:** MIT (code/configs), CC-BY-4.0 (manuscript text & figures)",
         "",
         "## Abstract",

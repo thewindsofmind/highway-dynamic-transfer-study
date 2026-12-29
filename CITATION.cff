@@ -1,16 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this simulation framework, dataset, or manuscript in your research, please cite it as below. Simulation code and configs are MIT-licensed; manuscript text and publication figures are CC-BY-4.0."
 title: "Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom: A Tier 1 Multi-Fidelity Multibody, Control, and Global Sensitivity Study"
-version: "1.0.1-phase1-tier1"
+version: "1.0.2-phase1-tier1"
 date-released: "2026-12-29"
-# doi: "10.5281/zenodo.PENDING"  # Uncomment and replace once minted via GitHub-Zenodo release integration
 license: MIT
 license-url: "https://github.com/thewindsofmind/highway-dynamic-transfer-study/blob/main/LICENSE"
 authors:
   - family-names: "Dutton-Topper"
     given-names: "Andrew"
     affiliation: "Dutton-Topper Devices (Sole Proprietor)"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"  # Pending author ORCID
 keywords:
   - autonomous vehicles
   - cooperative adaptive cruise control

@@ -1,7 +1,7 @@
 # Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom
 
 **Author:** Andrew Dutton-Topper (Sole Proprietor, Dutton-Topper Devices)  
-**Release:** `v1.0.1-phase1-tier1` (superseding `v1.0-phase1-tier1`) | **Target Venue:** *IEEE Transactions on Intelligent Transportation Systems* (`IEEEtran`)  
+**Release:** `v1.0.2-phase1-tier1` (superseding `v1.0-phase1-tier1` and `v1.0.1-phase1-tier1`) | **Target Venue:** *IEEE Transactions on Intelligent Transportation Systems* (`IEEEtran`)  
 **Licenses:** MIT (code/configs), CC-BY-4.0 (manuscript text & figures)
 
 ## Abstract

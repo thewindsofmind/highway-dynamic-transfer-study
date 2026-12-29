@@ -4,8 +4,8 @@
 *Phase 1 (Tier 1 Multi-Fidelity Multibody, Control, Aero-Wake Surrogate, and Global Sensitivity Study)*
 
 - **Author**: Andrew Dutton-Topper, Sole Proprietor (`Dutton-Topper Devices`)
-- **Release Tag**: `v1.0.1-phase1-tier1` *(supersedes `v1.0-phase1-tier1` with audited Sobol/table exports, figure polish, and Zenodo archival metadata)*
-- **Archival DOI**: *Pending Zenodo minting upon `v1.0.1-phase1-tier1` GitHub release*
+- **Release Tag**: `v1.0.2-phase1-tier1` *(supersedes `v1.0-phase1-tier1` and `v1.0.1-phase1-tier1` with pre-Zenodo schema cleanup, explicit Abort Case 2 Sobol caption, and orphan-float elimination)*
+- **Archival DOI**: *To be minted upon Zenodo-linked GitHub release*
 - **Target Venue Format**: *IEEE Transactions on Intelligent Transportation Systems* (`IEEEtran`)
 - **Licenses**: Simulation code, scripts, and configs under **MIT** ([LICENSE](LICENSE)); manuscript text (`paper/manuscript.tex`, `paper/manuscript.md`, `paper/manuscript.pdf`) and publication figures (`paper/figures/`) under **CC-BY-4.0**.
 
@@ -27,7 +27,7 @@ The architecture is engineered specifically for low-volume, time-critical transf
 
 | Phase / Tier | Scope | Status | Directory |
 | :--- | :--- | :--- | :--- |
-| **Phase 1 (Tier 1)** | GPU-batched twin 14-DOF nonlinear EV multibody dynamics, CACC/MPC, ISO 8608 Class A/B/C road synthesis, online ISO 2631-1 cabin NVH, aero-wake/binding surrogate, polytropic sabot + 52 L plenum, 3-tier abort, Saltelli Sobol GSA, Richardson `dt` convergence, and 7 corner-case handoffs | **Complete (`v1.0.1-phase1-tier1`)** | `phase1_tier1_multibody/` |
+| **Phase 1 (Tier 1)** | GPU-batched twin 14-DOF nonlinear EV multibody dynamics, CACC/MPC, ISO 8608 Class A/B/C road synthesis, online ISO 2631-1 cabin NVH, aero-wake/binding surrogate, polytropic sabot + 52 L plenum, 3-tier abort, Saltelli Sobol GSA, Richardson `dt` convergence, and 7 corner-case handoffs | **Complete (`v1.0.2-phase1-tier1`)** | `phase1_tier1_multibody/` |
 | **Phase 2 (Tier 2)** | Nested scale-resolving OpenFOAM IDDES/SBES or LBM CFD (Stage 1 macroscopic wake + Stage 2 boom/collar sub-domain) parameterized by `handoff/tier2_cfd_handoff.json` | Interface Spec Ready | `phase2_tier2_cfd/` |
 | **Phase 3 (Tier 3)** | One-way transient CalculiX FEA & targeted two-way preCICE FSI on boom, linear roller guides, and elastomeric collar parameterized by `handoff/tier3_fsi_handoff.json` | Interface Spec Ready | `phase3_tier3_fsi/` |
 | **Phase 4 (Tier 4)** | Moving-belt wind tunnel & closed proving-ground hardware trials | Planned Downstream | — |

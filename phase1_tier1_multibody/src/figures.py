@@ -349,7 +349,7 @@ def make_fig5_failure_phase_curves(repo_root: Path, fig_dir: Path) -> None:
         ("tire_speed", "Tire Speed Rating", OKABE_ITO["gray"]),
     ]
 
-    fig, axes = plt.subplots(2, 2, figsize=(7.1, 4.8), sharex=True, sharey=True)
+    fig, axes = plt.subplots(2, 2, figsize=(7.1, 4.4), sharex=True, sharey=True)
     for ax, (key, title) in zip(axes.flat, panels):
         rows = pdata[key]
         speeds = np.array([r["speed_m_s"] for r in rows])
@@ -448,7 +448,7 @@ def make_fig7_diagnostic_traces(repo_root: Path, fig_dir: Path) -> None:
     v_ok = tb["v_max_m_s"]
     v_ov = tb["v_over_m_s"]
 
-    fig, axes = plt.subplots(5, 1, figsize=(7.1, 5.2), sharex=True)
+    fig, axes = plt.subplots(5, 1, figsize=(7.1, 4.4), sharex=True)
     series = [
         ("bumper_gap_m", "Bumper Gap\n(m)", None),
         ("binding_force_N", "Bearing Binding\nForce (N)", None),
