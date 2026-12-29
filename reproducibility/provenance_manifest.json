@@ -87,8 +87,8 @@
       "n_handoff_corner_cases": 7
     },
     "build_paper": {
-      "timestamp_utc": "2026-12-29T03:26:10.541876+00:00",
-      "wall_clock_s": 11.399,
+      "timestamp_utc": "2026-12-29T04:04:49.753151+00:00",
+      "wall_clock_s": 5.935,
       "n_figures": 7,
       "figure_files": [
         "fig1_method13_schematic.pdf",
@@ -112,7 +112,7 @@
       }
     }
   },
-  "updated_utc": "2026-12-29T03:26:09.297212+00:00",
+  "updated_utc": "2026-12-29T04:04:49.083173+00:00",
   "git_commit": "not_initialized_or_git_unavailable",
   "hardware": {
     "machine": "Lenovo Legion 5i Pro",
@@ -125,8 +125,8 @@
       "gpu_name": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
       "vram_total_mib": 8192.0,
       "driver_version": "621.47",
-      "gpu_temp_c": 39.94,
-      "gpu_power_w": 31.06
+      "gpu_temp_c": 36.91,
+      "gpu_power_w": 32.34
     }
   },
   "libraries": {

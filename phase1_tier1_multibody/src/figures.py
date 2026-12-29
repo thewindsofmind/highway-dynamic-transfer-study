@@ -73,7 +73,7 @@ def make_fig1_schematic(fig_dir: Path) -> None:
     # --- Panel A: Side Elevation (Kinematics, Pneumatic Boom, 52 L Plenum, Gates, Optical Link) ---
     ax = ax_top
     ax.set_xlim(-0.5, 12.7)
-    ax.set_ylim(-0.3, 3.0)
+    ax.set_ylim(-0.48, 3.05)
     ax.axis("off")
     ax.set_title("(a) Side Elevation: Compliant Telescoping Pneumatic Flying Boom & Commit-or-Retain Gates", fontweight="bold", loc="left")
 
@@ -81,7 +81,7 @@ def make_fig1_schematic(fig_dir: Path) -> None:
     ax.plot([-0.3, 12.5], [0.0, 0.0], color=OKABE_ITO["black"], lw=1.4)
     for xh in np.linspace(-0.2, 12.3, 38):
         ax.plot([xh, xh - 0.14], [0.0, -0.14], color=OKABE_ITO["gray"], lw=0.6)
-    ax.text(6.1, -0.26, "ISO 8608 Class A / B / C Highway Surface (Moving Reference Frame X_lead in FP64)", ha="center", fontsize=7.5)
+    ax.text(6.1, -0.34, r"ISO 8608 Class A / B / C Highway Surface (Moving Reference Frame $X_{\mathrm{lead}}$ in FP64)", ha="center", fontsize=7.4)
 
     # Trailing Recipient EV (left, x = 0.2 to 5.05) and Lead Delivery EV (right, x = 7.55 to 12.40) -> gap = 2.50 m
     foll_body = patches.FancyBboxPatch((0.2, 0.35), 4.85, 1.38, boxstyle="round,pad=0.06,rounding_size=0.18",
@@ -94,8 +94,8 @@ def make_fig1_schematic(fig_dir: Path) -> None:
         ax.add_patch(patches.Circle((wx, 0.34), 0.33, fc="#333333", ec="black", lw=0.8))
         ax.add_patch(patches.Circle((wx, 0.34), 0.14, fc="#BBBBBB", ec="black", lw=0.5))
 
-    ax.text(2.4, 1.48, "Trailing Recipient EV\n(14-DOF, CACC + Lateral MPC)", ha="center", va="center", fontsize=7.8, fontweight="bold", color=OKABE_ITO["blue"])
-    ax.text(10.0, 1.48, "Lead Delivery EV\n(14-DOF, Asymmetric Cap 7.2 m/s^2)", ha="center", va="center", fontsize=7.8, fontweight="bold", color=OKABE_ITO["green"])
+    ax.text(2.4, 1.46, "Trailing Recipient EV\n(14-DOF, CACC + Lateral MPC)", ha="center", va="center", fontsize=7.6, fontweight="bold", color=OKABE_ITO["blue"])
+    ax.text(10.0, 1.46, "Lead Delivery EV\n" + r"(14-DOF, Asym. Cap $7.2\ \mathrm{m/s}^2$)", ha="center", va="center", fontsize=7.6, fontweight="bold", color=OKABE_ITO["green"])
 
     # 52 L Receiver Dead Plenum inside follower nose
     plenum = patches.Rectangle((3.55, 0.72), 1.35, 0.48, fc="#FFF2CC", ec=OKABE_ITO["orange"], lw=1.1, ls="--")
@@ -133,32 +133,33 @@ def make_fig1_schematic(fig_dir: Path) -> None:
     ax.plot([5.24, 5.24], [0.74, 1.18], color=OKABE_ITO["vermilion"], lw=2.0)
     ax.plot([7.44, 7.44], [0.74, 1.18], color=OKABE_ITO["vermilion"], lw=2.0)
 
-    # Optical/IR tail-to-nose link (5 ms) & 2 mm fiducial
-    ax.annotate("", xy=(5.08, 1.65), xytext=(7.52, 1.65),
+    # Optical/IR tail-to-nose link (5 ms) & 2 mm fiducial (cleanly above roofline)
+    ax.annotate("", xy=(5.08, 1.62), xytext=(7.52, 1.62),
                 arrowprops=dict(arrowstyle="<->", color=OKABE_ITO["sky"], lw=1.6, ls="--"))
-    ax.text(6.30, 1.80, "EW-Resilient 5 ms Optical/IR Link + 2 mm Fiducial", ha="center", fontsize=7.3, fontweight="bold", color=OKABE_ITO["blue"])
+    ax.text(6.30, 1.72, "5 ms Optical/IR Link\n+ 2 mm Fiducial", ha="center", va="bottom", fontsize=6.7, fontweight="bold", color=OKABE_ITO["blue"],
+            bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.85))
 
     # Annotations (cleanly separated horizontally with zero text overlap)
-    ax.annotate("Magnetic Collar\n(<15 ms) & Muzzle Gate", xy=(5.18, 1.22), xytext=(2.65, 2.52),
+    ax.annotate("Magnetic Collar\n(<15 ms) & Muzzle Gate", xy=(5.14, 1.22), xytext=(2.40, 2.52),
                 ha="center", fontsize=6.8, arrowprops=dict(arrowstyle="->", lw=0.8))
-    ax.annotate("Telescoping Overlap >=0.45 m\n(13B Linear Roller Guides,\n0.60 m Zero-Axial Stroke)", xy=(6.32, 1.13), xytext=(6.30, 2.48),
-                ha="center", fontsize=6.8, arrowprops=dict(arrowstyle="->", lw=0.8, color=OKABE_ITO["vermilion"]))
-    ax.annotate("2-DOF Tail Gimbal &\nBreech Retain Gate", xy=(7.55, 1.12), xytext=(9.85, 2.52),
+    ax.annotate(r"Telescoping Overlap $\geq 0.45$ m" + "\n(13B Linear Roller Guides,\n0.60 m Zero-Axial Stroke)", xy=(6.32, 1.13), xytext=(6.30, 2.50),
+                ha="center", fontsize=6.7, arrowprops=dict(arrowstyle="->", lw=0.8, color=OKABE_ITO["vermilion"]))
+    ax.annotate("2-DOF Tail Gimbal &\nBreech Retain Gate", xy=(7.55, 1.12), xytext=(10.10, 2.54),
                 ha="center", fontsize=6.8, arrowprops=dict(arrowstyle="->", lw=0.8))
-    ax.annotate("", xy=(5.05, 0.22), xytext=(7.55, 0.22), arrowprops=dict(arrowstyle="<->", lw=1.0))
-    ax.text(6.30, 0.32, "g_0 = 2.50 m\n(Wake Cavity)", ha="center", va="bottom", fontsize=6.8)
+    ax.annotate("", xy=(5.05, 0.25), xytext=(7.55, 0.25), arrowprops=dict(arrowstyle="<->", lw=1.0))
+    ax.text(6.30, 0.31, r"$g_0 = 2.50$ m" + "\n(Wake Cavity)", ha="center", va="bottom", fontsize=6.7)
 
     # Motion arrow (cleanly separated from text)
-    ax.annotate("", xy=(12.35, 2.02), xytext=(10.25, 2.02),
+    ax.annotate("", xy=(12.35, 1.98), xytext=(10.45, 1.98),
                 arrowprops=dict(arrowstyle="->", lw=1.4, color="black"))
-    ax.text(11.30, 2.12, "V = 15 to 75 m/s (~160 mph)", ha="center", fontsize=7.1, fontweight="bold")
+    ax.text(11.40, 2.08, r"$V = 15$–$75$ m/s ($\approx 160$ mph)", ha="center", fontsize=6.9, fontweight="bold")
 
     # --- Panel B: Plan View (Crosswind Wake Deflection & Shear-Layer Vortex Shedding) ---
     ax2 = ax_plan
     ax2.set_xlim(-0.5, 12.7)
-    ax2.set_ylim(-1.6, 1.7)
+    ax2.set_ylim(-1.65, 1.7)
     ax2.axis("off")
-    ax2.set_title("(b) Plan View: Close-Platoon Wake Cavity & 8 m/s Crosswind Lateral Shift (Beta ~ 6.5 deg @ 70 m/s)", fontweight="bold", loc="left")
+    ax2.set_title(r"(b) Plan View: Close-Platoon Wake Cavity & 8 m/s Crosswind Lateral Shift ($\beta \approx 6.5^\circ$ @ 70 m/s)", fontweight="bold", loc="left")
 
     # Vehicles in plan view
     ax2.add_patch(patches.Rectangle((0.2, -0.95), 4.85, 1.90, fc="#DCEEF8", ec=OKABE_ITO["blue"], lw=1.2))
@@ -170,17 +171,18 @@ def make_fig1_schematic(fig_dir: Path) -> None:
     wake_poly = patches.Polygon([[7.55, -0.95], [7.55, 0.95], [5.05, 1.28], [5.05, -0.62]],
                                 fc="#F0E442", alpha=0.25, ec=OKABE_ITO["orange"], lw=1.1, ls="--")
     ax2.add_patch(wake_poly)
-    ax2.text(6.30, 0.62, "Deflected Wake Core\n(Up to 22% Drag Red.)", ha="center", fontsize=6.9, color="#8A5A00")
+    ax2.text(6.30, 0.65, "Deflected Wake Core\n(Up to 22% Drag Red.)", ha="center", fontsize=6.8, color="#8A5A00")
 
     # Carbon boom (0.170 m OD) centered on vehicle axis
     ax2.add_patch(patches.Rectangle((5.05, -0.10), 2.50, 0.20, fc="#555555", ec="black", lw=0.9))
-    ax2.text(6.30, -0.35, "0.170 m OD Boom Flank Exposed to\n5-15 Hz Shear Layer (~255 N, ~159 N*m)", ha="center", fontsize=6.8, color=OKABE_ITO["vermilion"])
+    ax2.text(6.30, -0.34, "0.170 m OD Boom Flank Exposed to\n" + r"5–15 Hz Shear Layer ($\approx 255$ N, $\approx 159$ N$\cdot$m)", ha="center", va="top", fontsize=6.7, color=OKABE_ITO["vermilion"],
+             bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.80))
 
     # Crosswind arrows from bottom (+y)
     for xw in [5.5, 6.3, 7.1]:
-        ax2.annotate("", xy=(xw, -0.82), xytext=(xw, -1.48),
+        ax2.annotate("", xy=(xw, -0.88), xytext=(xw, -1.45),
                      arrowprops=dict(arrowstyle="->", color=OKABE_ITO["vermilion"], lw=1.3))
-    ax2.text(6.3, -1.58, "8 m/s Steady Crosswind -> Lateral Wake Shift Delta_y_w ~ 0.29 m", ha="center", fontsize=7.3, color=OKABE_ITO["vermilion"], fontweight="bold")
+    ax2.text(6.3, -1.58, r"8 m/s Steady Crosswind $\rightarrow$ Lateral Wake Shift $\Delta y_w \approx 0.29$ m", ha="center", fontsize=7.2, color=OKABE_ITO["vermilion"], fontweight="bold")
 
     _save_fig(fig, fig_dir, "fig1_method13_schematic")
 
@@ -191,7 +193,22 @@ def make_fig2_trade_space(repo_root: Path, fig_dir: Path, all_rows: Dict[str, Di
     # Drop analytical row 13 and append Tier 1 simulated Method 13 envelopes cleanly
     df_other = df_t1[df_t1["method_id"] != 13].copy()
 
-    labels = [f"M{int(r['method_id'])}: {str(r['name'])[:34]}" for _, r in df_other.iterrows()]
+    short_names = {
+        1: "M1: Side-by-Side Ballistic Projectile",
+        2: "M2: Side-by-Side Tether & Trolley",
+        3: "M3: Roof Multi-DOF Robotic Arm",
+        4: "M4: Side-by-Side Fixed-Wing UAV",
+        5: "M5: Side-by-Side Rotating-Wing UAV",
+        6: "M6: Interlocking Gullwing & Chute",
+        7: "M7: Inline Trailing Drogue Tether",
+        8: "M8: Inline Railroad Knuckle Coupler",
+        9: "M9: Inline Tethered Steerable Kite",
+        10: "M10: Front-Fascia Venturi Funnel",
+        11: "M11: Stationary Roadside Launcher",
+        12: "M12: Front-Hinged Pivoting Oar Boom",
+        14: "M14: Inline Trapped-Wake Linear Motor",
+    }
+    labels = [short_names.get(int(r["method_id"]), f"M{int(r['method_id'])}: {str(r['name'])}") for _, r in df_other.iterrows()]
     v_calm = list(df_other["vmax_calm_m_s"].values)
     v_wind = list(df_other["vmax_crosswind_m_s"].values)
 
@@ -213,7 +230,7 @@ def make_fig2_trade_space(repo_root: Path, fig_dir: Path, all_rows: Dict[str, Di
 
     y = np.arange(len(labels))
     h = 0.38
-    fig, ax = plt.subplots(figsize=(7.1, 4.9))
+    fig, ax = plt.subplots(figsize=(7.1, 3.95))
     ax.barh(y + h / 2, v_calm, height=h, color=OKABE_ITO["blue"], label="Calm Air (0 m/s)")
     ax.barh(y - h / 2, v_wind, height=h, color=OKABE_ITO["vermilion"], label="8 m/s Steady Crosswind")
 
@@ -223,10 +240,10 @@ def make_fig2_trade_space(repo_root: Path, fig_dir: Path, all_rows: Dict[str, Di
     ax.axvline(71.5, color=OKABE_ITO["purple"], ls=":", lw=1.1, label="160 mph (71.5 m/s) Corridor Target")
 
     ax.set_yticks(y)
-    ax.set_yticklabels(labels)
+    ax.set_yticklabels(labels, fontsize=7.2)
     ax.set_xlabel(r"Maximum Safe Operating Velocity $V_{\max}$ (m/s)")
     ax.set_title("Design-Space Down-Selection: Analytical Bounds (Methods 1–12, 14) vs. Tier 1 Method 13", fontweight="bold")
-    ax.set_xlim(0, 88)
+    ax.set_xlim(0, 90)
     ax.grid(axis="x")
     ax.legend(loc="lower right", framealpha=0.95)
     _save_fig(fig, fig_dir, "fig2_trade_space_comparison")
@@ -276,8 +293,8 @@ def make_fig3_regime1_matrix(fig_dir: Path, all_rows: Dict[str, Dict[str, Any]])
 def make_fig4_three_regime_ladder(fig_dir: Path, all_rows: Dict[str, Dict[str, Any]]) -> None:
     """Figure 4: Full Three-Regime Operational Envelope Ladder (3B -> 3A -> R1 -> R2 160 mph Optical)."""
     regimes = [
-        ("Regime 3B\nClass C Rough\n(IRI 8.6, mu=0.70)", "Regime_3B_Optical_Config_H_13B_W8"),
-        ("Regime 3A\nClass B MSR\n(IRI 4.3, mu=0.70)", "Regime_3A_Optical_Config_H_13B_W8"),
+        ("Regime 3B\nClass C Rough\n" + r"(IRI 8.6, $\mu=0.70$)", "Regime_3B_Optical_Config_H_13B_W8"),
+        ("Regime 3A\nClass B MSR\n" + r"(IRI 4.3, $\mu=0.70$)", "Regime_3A_Optical_Config_H_13B_W8"),
         ("Regime 1\nClass A RF V2V\n(IRI 1.0, 50 ms)", "R1_Config_H_13B_W8"),
         ("Regime 2\nClass A Optical\n(IRI 1.0, 15 ms)", "R2_Optical_Config_H_13B_W8"),
     ]
@@ -289,22 +306,24 @@ def make_fig4_three_regime_ladder(fig_dir: Path, all_rows: Dict[str, Dict[str, A
 
     x = np.arange(len(regimes))
     w = 0.25
-    fig, ax = plt.subplots(figsize=(7.1, 3.5))
+    fig, ax = plt.subplots(figsize=(7.1, 3.2))
     for i, (ab, lbl, col) in enumerate(abort_specs):
         vals = [float(all_rows[f"{pref}_{ab}"]["v_max_m_s"]) for _, pref in regimes]
+        lims = [all_rows[f"{pref}_{ab}"]["first_limiting_mode"] for _, pref in regimes]
         bars = ax.bar(x + (i - 1) * w, vals, width=w, color=col, edgecolor="black", lw=0.65, label=lbl)
-        for b, v in zip(bars, vals):
-            ax.text(b.get_x() + b.get_width() / 2, v + 1.2, f"{v:.1f}", ha="center", va="bottom", fontsize=7.0, fontweight="bold")
+        for b, v, lm in zip(bars, vals, lims):
+            txt = f"{v:.1f}*" if lm == "upper_sweep_bound" else f"{v:.1f}"
+            ax.text(b.get_x() + b.get_width() / 2, v + 1.2, txt, ha="center", va="bottom", fontsize=6.8, fontweight="bold")
 
     ax.axhline(71.5, color=OKABE_ITO["purple"], ls="--", lw=1.2, label="160 mph (71.5 m/s) Intact Corridor Target")
-    ax.axhline(50.0, color=OKABE_ITO["orange"], ls=":", lw=1.1, label="RF 50 ms Symmetric Cliff (50.0 m/s)")
+    ax.axhline(50.0, color=OKABE_ITO["orange"], ls=":", lw=1.1, label="RF 50 ms Determ. Cliff (50.0 m/s) / R3 Cap*")
     ax.set_xticks(x)
     ax.set_xticklabels([r[0] for r in regimes])
-    ax.set_ylabel(r"Confirmed $V_{\max}$ (m/s, Config H + 13B, 8 m/s Crosswind)")
-    ax.set_title("Unified Three-Regime Operational Envelope Ladder: Rough Theater MSRs to 160 mph Optical Expressway", fontweight="bold")
-    ax.set_ylim(0, 102)
+    ax.set_ylabel(r"Confirmed $V_{\max}$ (m/s, Config H + 13B, 8 m/s Wind)")
+    ax.set_title("Unified Three-Regime Operational Ladder (*Right-Censored at 50.0 m/s Regime 3 Upper Sweep Bound)", fontweight="bold", fontsize=8.4)
+    ax.set_ylim(0, 104)
     ax.grid(axis="y")
-    ax.legend(loc="upper left", ncol=2, framealpha=0.95, fontsize=7.0)
+    ax.legend(loc="upper left", ncol=2, framealpha=0.95, fontsize=6.8)
     _save_fig(fig, fig_dir, "fig4_three_regime_ladder")
 
 
@@ -364,7 +383,7 @@ def make_fig6_sobol_tornado(repo_root: Path, fig_dir: Path) -> None:
 
     pretty = {
         "Gd_n0_m3": r"Road PSD $G_d(n_0)$",
-        "m_parcel_kg": r"Parcel Mass $m_p$",
+        "m_parcel_kg": r"Payload Mass $m_p$",
         "wind_speed_m_s": r"Crosswind Speed $V_w$",
         "wind_yaw_deg": r"Wind Yaw Angle $\psi_w$",
         "v2v_brake_lag_s": r"V2V + Brake Lag $\Delta\tau$",
@@ -375,29 +394,31 @@ def make_fig6_sobol_tornado(repo_root: Path, fig_dir: Path) -> None:
         "bumper_gap_m": r"Bumper Gap $g_0$",
     }
 
-    fig, axes = plt.subplots(1, 2, figsize=(7.1, 3.7), sharex=True)
+    fig, axes = plt.subplots(1, 2, figsize=(7.1, 3.5), sharex=True)
     for ax, ch, title_pfx in zip(axes, ["Config_P", "Config_H"], ["(a) Config P + 13B", "(b) Config H + 13B"]):
         m = sdata[ch]["metrics"]["composite_utilization"]
         v_ev = sdata[ch]["v_eval_m_s"]
         names = [pretty.get(n, n) for n in m["names"]]
-        s1 = np.array(m["S1"])
-        s1_ci = np.array(m["S1_conf95"])
-        st = np.array(m["ST"])
-        st_ci = np.array(m["ST_conf95"])
+        s1 = np.clip(np.array(m["S1"], dtype=float), 0.0, 1.0)
+        s1_ci = np.abs(np.array(m["S1_conf95"], dtype=float))
+        st = np.clip(np.array(m["ST"], dtype=float), 0.0, 1.0)
+        st_ci = np.abs(np.array(m["ST_conf95"], dtype=float))
 
         order = np.argsort(st)
         y = np.arange(len(names))
         h = 0.36
-        ax.barh(y + h / 2, np.clip(st[order], 0, 1.2), xerr=st_ci[order], height=h, color=OKABE_ITO["blue"],
+        st_err = [np.minimum(st[order], st_ci[order]), np.minimum(1.0 - st[order], st_ci[order])]
+        s1_err = [np.minimum(s1[order], s1_ci[order]), np.minimum(1.0 - s1[order], s1_ci[order])]
+        ax.barh(y + h / 2, st[order], xerr=st_err, height=h, color=OKABE_ITO["blue"],
                 ecolor="black", capsize=2.0, error_kw={"lw": 0.7}, label=r"Total-Order $S_T$ (95% CI)")
-        ax.barh(y - h / 2, np.clip(s1[order], 0, 1.2), xerr=s1_ci[order], height=h, color=OKABE_ITO["orange"],
+        ax.barh(y - h / 2, s1[order], xerr=s1_err, height=h, color=OKABE_ITO["orange"],
                 ecolor="black", capsize=2.0, error_kw={"lw": 0.7}, label=r"First-Order $S_1$ (95% CI)")
         ax.set_yticks(y)
         ax.set_yticklabels([names[i] for i in order])
         ax.set_xlabel("Sobol Sensitivity Index")
-        ax.set_title(f"{title_pfx} @ $0.95 V_{{\\max}} = {v_ev:.1f}$ m/s", fontweight="bold")
+        ax.set_title(f"{title_pfx} @ $0.95 V_{{\\max}} = {v_ev:.2f}$ m/s", fontweight="bold")
         ax.grid(axis="x")
-        ax.set_xlim(0.0, min(1.15, max(0.65, float(np.max(np.clip(st, 0, 1.0) + np.clip(st_ci, 0, 0.3))) + 0.08)))
+        ax.set_xlim(0.0, 0.65)
 
     axes[1].legend(loc="lower right", framealpha=0.95)
     fig.tight_layout()
@@ -427,28 +448,29 @@ def make_fig7_diagnostic_traces(repo_root: Path, fig_dir: Path) -> None:
     v_ok = tb["v_max_m_s"]
     v_ov = tb["v_over_m_s"]
 
-    fig, axes = plt.subplots(5, 1, figsize=(7.1, 6.4), sharex=True)
+    fig, axes = plt.subplots(5, 1, figsize=(7.1, 5.2), sharex=True)
     series = [
         ("bumper_gap_m", "Bumper Gap\n(m)", None),
         ("binding_force_N", "Bearing Binding\nForce (N)", None),
         ("sabot_accel_g", "Sabot Accel.\n(g)", 50.0),
-        ("cabin_aw_foll_m_s2", "ISO 2631-1\nCabin $a_w$ (m/s$^2$)", 0.63),
-        ("tire_dlc_inst_front", "Front Tire\nLoad Dev. |dFz|/Fz0", 0.30),
+        ("cabin_aw_foll_m_s2", "ISO 2631-1\n" + r"Cabin $a_w$ (m/s$^2$)", 0.63),
+        ("tire_dlc_inst_front", "Front Tire\n" + r"$|\Delta F_z|/F_{z,0}$", 0.30),
     ]
     for ax, (key, ylabel, thresh) in zip(axes, series):
         ax.plot(t_ok, tr_ok[key], color=OKABE_ITO["blue"], lw=1.1, label=f"$V_{{\\max}} = {v_ok:.1f}$ m/s (Compliant)")
         ax.plot(t_ov, tr_ov[key], color=OKABE_ITO["vermilion"], lw=1.0, ls="--", label=f"$V_{{\\max}} + 2.5 = {v_ov:.1f}$ m/s (Onset)")
         if thresh is not None:
             ax.axhline(thresh, color=OKABE_ITO["gray"], ls=":", lw=0.9)
-        ax.set_ylabel(ylabel, fontsize=7.6)
+        ax.set_ylabel(ylabel, fontsize=7.4)
         ax.grid(True)
 
     axes[0].set_title(
-        f"100 Hz Diagnostic Failure-Onset Traces ({tb['scenario_id'].replace('_', ' ')})",
+        "100 Hz Diagnostic Failure-Onset Traces (Regime 1: Config H + 13A, 8 m/s Crosswind, Abort Case 2)",
         fontweight="bold",
+        fontsize=8.5,
     )
-    axes[0].legend(loc="upper right", ncol=2, framealpha=0.95)
-    axes[-1].set_xlabel("Simulation Time $t$ (s) [Sabot Launch @ 1.50 s, 50% Mid-Tube Abort @ ~1.69 s]")
+    axes[0].legend(loc="upper right", ncol=2, framealpha=0.95, fontsize=7.2)
+    axes[-1].set_xlabel(r"Simulation Time $t$ (s) [Sabot Launch @ 1.50 s, 50% Mid-Tube Abort @ $\approx 1.69$ s]")
     fig.tight_layout()
     _save_fig(fig, fig_dir, "fig7_diagnostic_traces_100hz")
 

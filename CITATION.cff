@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this simulation framework, dataset, or manuscript in your research, please cite it as below."
-title: "Autonomous High-Speed Highway Parcel Transfer via Inline Compliant Telescoping Pneumatic Flying Boom: Phase 1 Multi-Fidelity Multibody, Control, Aero-Wake Surrogate, and Global Sensitivity Study"
+title: "Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom: A Tier 1 Multi-Fidelity Multibody, Control, and Global Sensitivity Study"
 version: "1.0.0-phase1-tier1"
 date-released: "2026-12-28"
 license: MIT

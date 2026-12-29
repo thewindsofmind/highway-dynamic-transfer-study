@@ -33,9 +33,9 @@ Following an analytical down-selection across **14 candidate architectures** ([T
   - Asymmetric lead cap (`7.2 vs 8.5 m/s²`, `Abort Case 2`) + Variant 13B linear roller guides: **`56.0 m/s` calm / `39.0 m/s` crosswind** (`Config P`) and **`55.0 m/s` calm / `49.0 m/s` crosswind** (`Config H`); `R = 1,500 m` curve ablation trims `Config H` crosswind to **`41.0 m/s`**.
   - Uncommanded catastrophic lead fault (`Abort Case 3`): Distinct residual safety floor at **`25.0–25.5 m/s`**.
 - **Regime 2 (Fresh Class A, $\mu=0.95$, EW-Resilient 5 ms Optical Link / 15 ms Diff Lag, 2 mm Fiducial)**:
-  - `Config H + 13B` clears the `160 mph (71.5 m/s)` corridor target: **`83.0 m/s` (`186 mph`) calm** and **`76.5 m/s` (`171.1 mph`) under `8 m/s` crosswind** across both Abort Cases 1 and 2 (`56.0 m/s` under Abort Case 3 uncommanded fault).
+  - `Config H + 13B` clears the `160 mph (71.5 m/s)` corridor target: **`83.0 m/s` (`185.7 mph`, Y-rated tire-speed ceiling) calm** and **`76.5 m/s` (`171.1 mph`, NVH-limited) under `8 m/s` crosswind** across both Abort Cases 1 and 2 (`55.5–56.0 m/s` under Abort Case 3 uncommanded fault).
 - **Regime 3 (Degraded Class B & Rough Class C Theater MSRs, $\mu=0.70$, Optical Link, Friction-Scaled 6.2/5.0/6.2 m/s² Braking)**:
-  - Tier 3A (`Class B`, `IRI ~ 4.3 m/km`): **`50.0 m/s` (`111.8 mph`)** unmanned tactical ceiling on `Config H + 13B` across all three abort cases.
+  - Tier 3A (`Class B`, `IRI ~ 4.3 m/km`): **`≥ 50.0 m/s` (`≥ 111.8 mph`, right-censored at the `50.0 m/s` Regime 3 upper sweep bound)** unmanned tactical ceiling on `Config H + 13B` across all three abort cases.
   - Tier 3B (`Class C`, `IRI ~ 8.6 m/km`): **`25.5–28.0 m/s` (`57.0–62.6 mph`)** on `Config H + 13B` (`17.5–19.0 m/s` on `Config P + 13B`).
 - **Sabot Containment**: **`100.0%`** (`0` uncontained highway ejections across all confirmed runs; `13.83 g` nominal catch `< 15 g` delicate tier, `0.0000 m/s` breech rebound, `<= 42.5 g` abort retention gate).
 

@@ -202,12 +202,24 @@ def run_saltelli_sobol_study(repo_root: Path, configs: Dict[str, Any]) -> Dict[s
                         )
             s2_pairs.sort(key=lambda d: abs(d["S2"]), reverse=True)
 
+            def _clean_idx(v: float) -> float:
+                fv = float(v)
+                if np.isnan(fv) or abs(fv) < 5e-5:
+                    return 0.0
+                return round(float(np.clip(fv, 0.0, 1.0)), 4)
+
+            def _clean_ci(v: float) -> float:
+                fv = float(v)
+                if np.isnan(fv) or abs(fv) < 5e-5:
+                    return 0.0
+                return round(float(np.clip(fv, 0.0, 1.0)), 4)
+
             ch_res["metrics"][out_name] = {
                 "names": problem["names"],
-                "S1": [round(float(v), 4) for v in si["S1"]],
-                "S1_conf95": [round(float(v), 4) for v in si["S1_conf"]],
-                "ST": [round(float(v), 4) for v in si["ST"]],
-                "ST_conf95": [round(float(v), 4) for v in si["ST_conf"]],
+                "S1": [_clean_idx(v) for v in si["S1"]],
+                "S1_conf95": [_clean_ci(v) for v in si["S1_conf"]],
+                "ST": [_clean_idx(v) for v in si["ST"]],
+                "ST_conf95": [_clean_ci(v) for v in si["ST_conf"]],
                 "top_S2": s2_pairs[:5],
             }
 
@@ -218,10 +230,10 @@ def run_saltelli_sobol_study(repo_root: Path, configs: Dict[str, Any]) -> Dict[s
                             "chassis": chassis_key,
                             "v_eval_m_s": v_eval,
                             "parameter": pname,
-                            "S1": round(float(si["S1"][p_i]), 4),
-                            "S1_conf95": round(float(si["S1_conf"][p_i]), 4),
-                            "ST": round(float(si["ST"][p_i]), 4),
-                            "ST_conf95": round(float(si["ST_conf"][p_i]), 4),
+                            "S1": _clean_idx(si["S1"][p_i]),
+                            "S1_conf95": _clean_ci(si["S1_conf"][p_i]),
+                            "ST": _clean_idx(si["ST"][p_i]),
+                            "ST_conf95": _clean_ci(si["ST_conf"][p_i]),
                         }
                     )
 
