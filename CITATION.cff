@@ -3,6 +3,14 @@ message: "If you use this simulation framework, dataset, or manuscript in your r
 title: "Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom: A Tier 1 Multi-Fidelity Multibody, Control, and Global Sensitivity Study"
 version: "1.0.2-phase1-tier1"
 date-released: "2026-12-29"
+doi: "10.5281/zenodo.25769899"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25769899"
+    description: "Zenodo version DOI for release v1.0.2-phase1-tier1"
+  - type: doi
+    value: "10.5281/zenodo.25769898"
+    description: "Zenodo concept DOI representing all versions (resolves to latest release)"
 license: MIT
 license-url: "https://github.com/thewindsofmind/highway-dynamic-transfer-study/blob/main/LICENSE"
 authors:

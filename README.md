@@ -1,11 +1,13 @@
 # `highway-dynamic-transfer-study`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25769898.svg)](https://doi.org/10.5281/zenodo.25769898)
+
 **Maximum Safe Operating Velocity of Autonomous High-Speed Highway Payload Transfer via an Inline Compliant Telescoping Pneumatic Flying Boom**
 *Phase 1 (Tier 1 Multi-Fidelity Multibody, Control, Aero-Wake Surrogate, and Global Sensitivity Study)*
 
 - **Author**: Andrew Dutton-Topper, Sole Proprietor (`Dutton-Topper Devices`)
 - **Release Tag**: `v1.0.2-phase1-tier1` *(supersedes `v1.0-phase1-tier1` and `v1.0.1-phase1-tier1` with pre-Zenodo schema cleanup, explicit Abort Case 2 Sobol caption, and orphan-float elimination)*
-- **Archival DOI**: *To be minted upon Zenodo-linked GitHub release*
+- **Archival DOIs (Zenodo)**: Concept DOI (all versions) [`10.5281/zenodo.25769898`](https://doi.org/10.5281/zenodo.25769898) | Version DOI (`v1.0.2-phase1-tier1`) [`10.5281/zenodo.25769899`](https://doi.org/10.5281/zenodo.25769899) ([Zenodo Record](https://zenodo.org/records/25769899))
 - **Target Venue Format**: *IEEE Transactions on Intelligent Transportation Systems* (`IEEEtran`)
 - **Licenses**: Simulation code, scripts, and configs under **MIT** ([LICENSE](LICENSE)); manuscript text (`paper/manuscript.tex`, `paper/manuscript.md`, `paper/manuscript.pdf`) and publication figures (`paper/figures/`) under **CC-BY-4.0**.
 
